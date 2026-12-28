@@ -45,21 +45,14 @@ It is the EFB only. It does not fly the aircraft. It gives no warnings, no stall
 ## Download and run
 
 1. Open the **Releases** page of this repository.
-2. Download `Meridian24.exe` from the **rc-v1.0** release.
-3. Put the file in any folder and double-click it.
-4. Click the **Meridian** rail at the bottom-left corner to open the tablet. Click it again to close it.
+2. Download `Meridian24.exe` from the **rc-v1.0** release and start it.
+3. Click the **Meridian** rail at the bottom-left corner to open the tablet. Click it again to close it.
 
 The window has no title bar. Open the settings button (the half-filled circle) and choose **Move & resize** to move or resize it. The app remembers the size and snaps to screen corners.
 
 **Requirements:** Windows 10 or 11 and the Microsoft Edge WebView2 Runtime. Windows 11 includes WebView2. Windows 10 can install it from Microsoft for free.
 
-**About SmartScreen:** rc-v1.0 is not code-signed yet. Windows SmartScreen can show “Windows protected your PC” on the first download. If you downloaded the file from this repository’s Releases page, click **More info**, then **Run anyway**. Code signing with a trusted certificate will show the publisher name and help build SmartScreen reputation in future releases.
-
-To close the app from a terminal, run:
-
-```powershell
-Meridian24.exe --stop
-```
+**About SmartScreen:** rc-v1.0 is not code-signed. Windows SmartScreen can show “Windows protected your PC” on the first download. If you downloaded the file from this repository’s Releases page, click **More info**, then **Run anyway**.
 
 ## Run from source
 
@@ -79,17 +72,6 @@ python meridian24.pyw --stop
 Meridian 24 has no browser or static-host version. The engine serves the page only to its own app window on loopback.
 
 The recorder uses the bundled `ffmpeg` from `imageio-ffmpeg`. The offline ATIS voice uses the bundled Piper model in `assets/tts/`.
-
-## Build the Windows `.exe`
-
-The build uses `Meridian24.spec` and `Meridian24.version` from the release project folder (they sit next to the `src` folder). Install PyInstaller, then run this from that folder:
-
-```powershell
-pip install pyinstaller
-python -m PyInstaller --clean --noconfirm --distpath bin --workpath "$TEMP/meridian24-build" Meridian24.spec
-```
-
-The spec bundles the app icon, version details, assets and offline voice. UPX is off to reduce false antivirus warnings. The result is `bin/Meridian24.exe`.
 
 ## Where it keeps files
 
