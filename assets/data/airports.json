@@ -1,0 +1,362 @@
+[
+ {
+  "icao": "IRFD",
+  "name": "Rockford",
+  "x": -2881,
+  "y": 20064,
+  "elevation": 5,
+  "runways": [
+   {
+    "runway": "07R/25L",
+    "length": "1,194m/3,917ft",
+    "surface": "Asphalt/Concrete"
+   },
+   {
+    "runway": "07C/25C",
+    "length": "1,122m/3,680ft",
+    "surface": "Asphalt/Concrete"
+   },
+   {
+    "runway": "07L/25R",
+    "length": "1,039m/3,408ft",
+    "surface": "Asphalt/Concrete"
+   }
+  ]
+ },
+ {
+  "icao": "IMLR",
+  "name": "Mellor",
+  "x": -19450,
+  "y": 14816,
+  "elevation": 40,
+  "runways": [
+   {
+    "runway": "07/25",
+    "length": "913m/2,997ft",
+    "surface": "Asphalt/Concrete"
+   }
+  ]
+ },
+ {
+  "icao": "IGAR",
+  "name": "Garry",
+  "x": -16340,
+  "y": 23717,
+  "elevation": 140,
+  "runways": [
+   {
+    "runway": "04/22",
+    "length": "908m/2,980ft",
+    "surface": "Asphalt/Concrete"
+   }
+  ]
+ },
+ {
+  "icao": "IBLT",
+  "name": "Boltic",
+  "x": -11250,
+  "y": 17513,
+  "elevation": 1241,
+  "runways": [
+   {
+    "runway": "01/19",
+    "length": "420m/1,378ft",
+    "surface": "Asphalt/Concrete"
+   }
+  ]
+ },
+ {
+  "icao": "ITRC",
+  "name": "Training Centre",
+  "x": -2133,
+  "y": 30356,
+  "elevation": 7,
+  "runways": [
+   {
+    "runway": "18/36",
+    "length": "392m/1,286ft",
+    "surface": "Asphalt/Concrete"
+   }
+  ]
+ },
+ {
+  "icao": "ILAR",
+  "name": "Larnaca",
+  "x": 21260,
+  "y": 32419,
+  "elevation": 16,
+  "runways": [
+   {
+    "runway": "09/27",
+    "length": "1023m/3355ft",
+    "surface": "concrete/asphalt"
+   }
+  ]
+ },
+ {
+  "icao": "IPAP",
+  "name": "Paphos",
+  "x": 31721,
+  "y": 34312,
+  "elevation": 112,
+  "runways": [
+   {
+    "runway": "17/35",
+    "length": "1038m/3404ft",
+    "surface": "concrete/asphalt"
+   }
+  ]
+ },
+ {
+  "icao": "IIAB",
+  "name": "McConnell",
+  "x": 23216,
+  "y": 40509,
+  "elevation": 15,
+  "runways": [
+   {
+    "runway": "09L/27R",
+    "length": "1319m/4329ft",
+    "surface": "concrete/asphalt"
+   },
+   {
+    "runway": "09R/27L",
+    "length": "1319m/4329ft",
+    "surface": "concrete/asphalt"
+   }
+  ]
+ },
+ {
+  "icao": "IHEN",
+  "name": "Henstridge",
+  "x": 17113,
+  "y": 41192,
+  "elevation": 6,
+  "runways": [
+   {
+    "runway": "17/35",
+    "length": "357m/1170ft",
+    "surface": "concrete/asphalt"
+   }
+  ]
+ },
+ {
+  "icao": "IBAR",
+  "name": "Barra",
+  "x": 28000,
+  "y": 38000,
+  "elevation": 7,
+  "runways": []
+ },
+ {
+  "icao": "IZOL",
+  "name": "Izolirani",
+  "x": 44758,
+  "y": 3280,
+  "elevation": 17,
+  "runways": [
+   {
+    "runway": "10/28",
+    "length": "1333m/4,375ft",
+    "surface": "Asphalt/Concrete"
+   }
+  ]
+ },
+ {
+  "icao": "IJAF",
+  "name": "Al Najaf",
+  "x": 46152,
+  "y": 242,
+  "elevation": 9,
+  "runways": [
+   {
+    "runway": "07/25",
+    "length": "694m/2,278ft",
+    "surface": "Concrete/Asphalt"
+   }
+  ]
+ },
+ {
+  "icao": "ISCM",
+  "name": "Scampton",
+  "x": 36078,
+  "y": -5009,
+  "elevation": 8,
+  "runways": [
+   {
+    "runway": "13/31",
+    "length": "552m/1,812ft",
+    "surface": "Concrete/Asphalt"
+   }
+  ]
+ },
+ {
+  "icao": "ITKO",
+  "name": "Tokyo",
+  "x": -7541,
+  "y": -32296,
+  "elevation": 30,
+  "publishedElevation": 1,
+  "runways": [
+   {
+    "runway": "13/31",
+    "length": "1,478m/4,850ft",
+    "surface": "Asphalt",
+    "elevation": {
+     "13": 17,
+     "31": 17
+    }
+   },
+   {
+    "runway": "02/20",
+    "length": "1,144m/3,754ft",
+    "surface": "Asphalt/Concrete",
+    "elevation": {
+     "02": 42,
+     "20": 42
+    }
+   }
+  ]
+ },
+ {
+  "icao": "IDCS",
+  "name": "Saba",
+  "x": -4910,
+  "y": -44973,
+  "elevation": 68,
+  "runways": [
+   {
+    "runway": "07/25",
+    "length": "229m/750ft",
+    "surface": "Asphalt/Concrete"
+   }
+  ]
+ },
+ {
+  "icao": "IBRD",
+  "name": "Bird Island",
+  "x": -1567,
+  "y": -38975,
+  "elevation": 5,
+  "runways": [
+   {
+    "runway": "08/26",
+    "length": "347m/1,137ft",
+    "surface": "Grass"
+   }
+  ]
+ },
+ {
+  "icao": "IPPH",
+  "name": "Perth",
+  "x": 18320,
+  "y": -20456,
+  "elevation": 41,
+  "runways": [
+   {
+    "runway": "11/29",
+    "length": "1,333m/4,375ft",
+    "surface": "Asphalt/Concrete"
+   },
+   {
+    "runway": "15/33",
+    "length": "1,116m/3,660ft",
+    "surface": "Asphalt/Concrete"
+   }
+  ]
+ },
+ {
+  "icao": "ILKL",
+  "name": "Lukla",
+  "x": 22590,
+  "y": -16515,
+  "elevation": 906,
+  "publishedElevation": 954,
+  "runways": [
+   {
+    "runway": "09/27",
+    "length": "397m/1,303ft",
+    "surface": "Asphalt/Concrete",
+    "elevation": {
+     "09": 957,
+     "27": 855
+    }
+   }
+  ]
+ },
+ {
+  "icao": "IBTH",
+  "name": "Saint Barthélemy",
+  "x": 5756,
+  "y": -4501,
+  "elevation": 15,
+  "runways": [
+   {
+    "runway": "09/27",
+    "length": "472m/1,547ft",
+    "surface": "Asphalt/Concrete"
+   }
+  ]
+ },
+ {
+  "icao": "ISKP",
+  "name": "Skopelos",
+  "x": 25444,
+  "y": 13157,
+  "elevation": 6,
+  "runways": [
+   {
+    "runway": "05/23",
+    "length": "194m/636ft",
+    "surface": "Grass"
+   }
+  ]
+ },
+ {
+  "icao": "IKFL",
+  "name": "Keflavik",
+  "x": -43088,
+  "y": -1587,
+  "elevation": 50,
+  "runways": [
+   {
+    "runway": "16/34",
+    "length": "1058m/3471ft",
+    "surface": "concrete/asphalt"
+   },
+   {
+    "runway": "07/25",
+    "length": "1058m/3471ft",
+    "surface": "concrete/asphalt"
+   }
+  ]
+ },
+ {
+  "icao": "ITEY",
+  "name": "Pingeyri",
+  "x": -41200,
+  "y": -9250,
+  "elevation": 232,
+  "runways": [
+   {
+    "runway": "13/31",
+    "length": "423m/1387ft",
+    "surface": "concrete"
+   }
+  ]
+ },
+ {
+  "icao": "ISAU",
+  "name": "Sauthemptona",
+  "x": -46107,
+  "y": 27523,
+  "elevation": 12,
+  "runways": [
+   {
+    "runway": "08/26",
+    "length": "778m/2,554ft",
+    "surface": "Asphalt/Concrete"
+   }
+  ]
+ }
+]

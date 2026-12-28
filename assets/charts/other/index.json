@@ -1,0 +1,66 @@
+{
+  "about": "Charts from sources other than AeroNav, kept outside the AeroNav library. engine/app.py merges this file with ../aeronav/index.json. Files named in hidden are fetched AeroNav entries left out of the library. File paths are relative to assets/charts/other.",
+  "hidden": [
+    "documents/ENROUTE_ENROUTE_ENR_ENROUTE_CHART.pdf"
+  ],
+  "plates": [
+    {
+      "icao": "ENROUTE",
+      "airport": "ENROUTE",
+      "id": "ATC24",
+      "title": "ENROUTE CHART",
+      "category": "ENROUTE",
+      "enroute": true,
+      "kind": "plate",
+      "file": "ENROUTE/ATC24_ENROUTE_CHART.png",
+      "width": 1587,
+      "height": 1320,
+      "stored": 237166,
+      "sha256": "24bc939079a9932f",
+      "source": "ATC24 Enroute Chart.pdf, supplied with the project",
+      "credit": "formicacidgd",
+      "sourceSha256": "0544b58792fe69d9",
+      "added": "2026-11-07",
+      "local": true
+    },
+    {
+      "icao": "ENROUTE",
+      "airport": "ENROUTE",
+      "id": "ENR6.11",
+      "title": "ENROUTE CHART (AIRWAYS)",
+      "category": "ENROUTE",
+      "enroute": true,
+      "kind": "plate",
+      "file": "ENROUTE/ENR611_ENROUTE_CHART_AIRWAYS.png",
+      "width": 1587,
+      "height": 1275,
+      "stored": 340377,
+      "sha256": "be3ff72fc3d6a23f",
+      "source": "https://drive.google.com/file/d/1NTWKX7m_0pCryrbdJc0m0gTMsxsiwveI/view",
+      "credit": "WilleK10",
+      "sourceSha256": "220c28c18c5e374b",
+      "added": "2026-12-12",
+      "local": true
+    },
+    {
+      "icao": "VFR",
+      "airport": "VFR",
+      "id": "VFR-1",
+      "title": "TRAFFIC PATTERN",
+      "category": "VFR",
+      "enroute": false,
+      "kind": "plate",
+      "file": "VFR/TRAFFIC_PATTERN.png",
+      "width": 1280,
+      "height": 740,
+      "stored": 186144,
+      "sha256": "4216430450d279e8",
+      "source": "https://commons.wikimedia.org/wiki/File:Airport_Traffic_Pattern_from_AIM_4-3-2.svg",
+      "credit": "FAA (public domain)",
+      "licence": "Public domain: work of the US Federal Aviation Administration (AIM 4-3-2), SVG vector by Begoon",
+      "sourceSha256": "96cbc0bea517263e",
+      "added": "2026-12-12",
+      "local": true
+    }
+  ]
+}

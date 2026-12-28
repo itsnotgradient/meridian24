@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Meridian 24</title>
+<link rel="icon" href="static/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="static/css/app.css?v=368">
+<style>
+  /* The app window is the tablet: no app chrome. Parked against the desktop,
+     it is only the rail; opened, the sheet fills the window the host gives it. */
+  html, body { height: 100%; margin: 0; background: transparent; overflow: hidden; }
+  .efb.efb-solo { position: fixed; inset: 0; z-index: 1; }
+  .efb-solo .efb-root { position: absolute; inset: 0; }
+
+  /* Overlay: collapsed, the window is the side of the tablet and nothing more.
+     Parked, its top-right corner is the one the host cuts out of the window
+     region, so the rail is rounded to the same radius while it is shut - the
+     page drawing that corner instead of a block of rail paint filling it in.
+     Open, the rail keeps square corners: the window region is square there, and
+     a rounded corner would punch a hole into it. */
+  .efb-overlay .efb-edge {
+    display: flex; width: 30px; height: 100%;
+    border-radius: 0;
+  }
+  .efb-overlay .efb-root:not(.is-open) .efb-edge {
+    border-radius: 0 14px 0 0;
+  }
+  /* Parked, the sheet is not on screen and must not paint: its background and
+     its shadow were filling the cut corner with a dark slab behind the rail. */
+  .efb-overlay .efb-root:not(.is-open) .efb-screen {
+    background: transparent;
+    box-shadow: none;
+  }
+  /* The sheet fills the window it was given, edge to edge. On Windows the
+     window cannot be transparent, so the host keeps the window exactly the
+     width of what is showing: the rail when parked, the tablet when out.
+     Nothing is ever drawn outside it, and nothing ever slides out of it. */
+  .efb-overlay .efb-screen {
+    left: 30px; bottom: 0; width: calc(100% - 30px); height: 100%;
+    border-radius: 0;
+    transform: none; opacity: 1; pointer-events: auto;
+    transition: none;
+  }
+  /* Opening is immediate: no fade, no scale, no slide. The page is already
+     drawn at the tablet's width while parked, so the host only widens the
+     window around it. */
+  .efb-overlay .efb-app {
+    transition: none; opacity: 1; pointer-events: auto;
+  }
+
+  /* Startup splash: the banner fills the window until the bag has its first
+     data, then fades away. The colours are the bag's own page colours. */
+  .boot-splash {
+    position: fixed; inset: 0; z-index: 1000;
+    display: grid; place-items: center;
+    background: #0a0a0c;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .45s ease;
+  }
+  .boot-splash.is-light { background: #f2f2f7; }
+  .boot-splash.is-in { opacity: 1; }
+  .boot-splash.is-out {
+    opacity: 0;
+    transition: opacity .65s cubic-bezier(.4, 0, .2, 1);
+  }
+  .boot-splash img {
+    width: min(72vw, 440px); height: auto; display: block;
+    transform: translateY(10px) scale(.97); opacity: .65;
+    transition: transform .7s cubic-bezier(.22, .8, .28, 1), opacity .55s ease;
+  }
+  .boot-splash.is-in img { transform: none; opacity: 1; }
+  .boot-splash.is-out img { transform: translateY(-6px) scale(1.015); }
+  @media (prefers-reduced-motion: reduce) {
+    .boot-splash, .boot-splash img { transition: none; }
+    .boot-splash img { transform: none; }
+  }
+</style>
+</head>
+<body>
+<div class="efb efb-solo efb-overlay" id="tablet"></div>
+
+<!-- Startup splash: the maker's banner, dark or light to match the bag. -->
+<div class="boot-splash" id="bootSplash" aria-hidden="true">
+  <img id="bootBanner" alt="Meridian 24">
+</div>
+<script>
+  (function () {
+    const splash = document.getElementById("bootSplash");
+    const banner = document.getElementById("bootBanner");
+    let mode = "auto";
+    try { mode = localStorage.getItem("fp24.efb.theme") || "auto"; } catch (error) {}
+    let systemDark = true;
+    try { systemDark = matchMedia("(prefers-color-scheme: dark)").matches; } catch (error) {}
+    const hour = new Date().getHours();
+    const light =
+      mode === "light" ||
+      (mode === "system" && !systemDark) ||
+      (mode === "auto" && !(hour >= 20 || hour < 8));
+    splash.classList.toggle("is-light", light);
+    banner.src = light ? "/static/brand/meridian24_white.png" : "/static/brand/meridian24_dark.png";
+    // The banner belongs to the open tablet, never to the parked dock rail: it
+    // waits until the sheet is pulled open the first time. Two frames let the
+    // hidden splash paint first, then the fade-in starts.
+    let opened = false;
+    let ready = false;
+    let hiding = false;
+    let shownAt = 0;
+    function hide() {
+      if (!opened || !ready || hiding) return;
+      if (!splash.isConnected || splash.classList.contains("is-out")) return;
+      hiding = true;
+      // A short floor so a fast launch does not flash the banner and go.
+      const wait = Math.max(0, 850 - (performance.now() - shownAt));
+      setTimeout(function () {
+        splash.classList.remove("is-in");
+        splash.classList.add("is-out");
+        setTimeout(function () { splash.remove(); }, 800);
+      }, wait);
+    }
+    function open() {
+      if (opened) return;
+      opened = true;
+      shownAt = performance.now();
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () { splash.classList.add("is-in"); });
+      });
+      hide();
+    }
+    window.__bootSplash = {
+      ready: function () {
+        ready = true;
+        hide();
+      },
+    };
+    const host = document.getElementById("tablet");
+    function checkOpen() {
+      if (host.querySelector(".efb-root.is-open")) {
+        observer.disconnect();
+        open();
+      }
+    }
+    const observer = new MutationObserver(checkOpen);
+    observer.observe(host, { childList: true, subtree: true, attributes: true, attributeFilter: ["class"] });
+    checkOpen();
+  })();
+</script>
+
+<!-- The clip question, drawn by the app itself. The shell says when it is due;
+     the card keeps the question inside the app and never uses a Windows box. -->
+<div class="clip-gate" id="clipGate" role="dialog" aria-modal="true"
+     aria-labelledby="clipGateName" hidden>
+  <div class="ask-card">
+    <span class="ask-name" id="clipGateName">START CLIPPING?</span>
+    <p class="ask-body">
+      Roblox is open. A light clip of what really happened, kept on this
+      computer and uploaded nowhere.
+    </p>
+    <ul class="ask-list">
+      <li><b>Cheap to run.</b> 480p at 10 frames a second, a few MB a minute,
+        encoded in the background.</li>
+      <li><b>Ends with the game, or on STOP CLIP.</b> It packs the clip and
+        every API tick into one zip here: <span class="ask-path">…</span></li>
+    </ul>
+    <div class="ask-actions">
+      <button id="clipLater" class="btn-ghost" type="button">NOT NOW</button>
+      <button id="clipStart" class="btn-primary" type="button">START CLIPPING</button>
+    </div>
+  </div>
+</div>
+<button id="clipStop" class="clip-stop" type="button" hidden>STOP CLIP</button>
+<!-- The app window loads this page; the engine serves its modules on loopback. -->
+<script type="module">
+  import { mountTablet } from "/static/js/tablet.js?v=357";
+
+  (async () => {
+  const host = document.getElementById("tablet");
+  let meta = null;
+
+  // The callsign this window last asked as. The sheet is the server's and is
+  // cleared when the app starts, so a bag reopened in the middle of a flight
+  // would otherwise forget which aeroplane is its own: a blank bag for the rest
+  // of the flight, and no flight in the album.
+  function storedSeat() {
+    try {
+      return localStorage.getItem("fp24.callsign") || "";
+    } catch {
+      return "";
+    }
+  }
+
+  function keepSeat(name) {
+    try {
+      if (name) localStorage.setItem("fp24.callsign", name);
+    } catch {
+      /* no storage: the sheet's own name still works while this window is open */
+    }
+  }
+
+  // The callsign the plan sheet filed under. This is the only name the bag
+  // knows itself by: the engine answers with that aircraft's own payload and
+  // that aircraft's plans, never anyone else's. Read once, and read again while
+  // no aircraft answers the name: the sheet is cleared at each launch, so the
+  // in-game callsign can be typed after the bag has read it.
+  //
+  // The in-game callsign comes first, because that is the name the feed carries
+  // and so the only name that finds the aeroplane. The sheet's own label is the
+  // flight (`NKS2443`), and asking with it drew a bag with no aircraft in it.
+  let draftedSeat = "";
+  // A finished plan clears its in-game callsign; stop asking under the old one.
+  window.addEventListener("fp24:draft-cleared", () => {
+    draftedSeat = "";
+    try {
+      localStorage.removeItem("fp24.callsign");
+    } catch {
+      /* no storage: the in-memory seat is still cleared */
+    }
+  });
+  async function draftCallsign(again = false) {
+    if (draftedSeat && !again) return draftedSeat;
+    try {
+      const body = await (await fetch("/api/draft")).json();
+      const draft = body?.draft || {};
+      draftedSeat = String(draft.ingame || draft.callsign || "").trim();
+    } catch {
+      /* no sheet on the server: nothing to ask as */
+    }
+    // No sheet (a fresh launch) is not the same as no aeroplane: the name this
+    // window asked for last is the pilot's own until the sheet says otherwise.
+    if (!draftedSeat) draftedSeat = storedSeat();
+    return draftedSeat;
+  }
+
+  // No aircraft for the name this window asks with, and no second look at the
+  // sheet in the last quarter minute: read it again.
+  let rereadAt = 0;
+  function rereadAllowed(tick) {
+    if (Object.keys(tick.own || {}).length) return true;
+    if (Date.now() - rereadAt < 15000) return true;
+    rereadAt = Date.now();
+    return false;
+  }
+
+  let pulling = false;
+  async function pull() {
+    if (pulling) return;
+    pulling = true;
+    try {
+      if (!meta) meta = await (await fetch("/api/meta")).json();
+      // The filed callsign: without it the bag would ask as nobody and draw an
+      // empty map.
+      const asked = await draftCallsign();
+      const query = asked ? `?callsign=${encodeURIComponent(asked)}` : "";
+      let tick = await (await fetch(`/api/state${query}`)).json();
+      // The sheet is the server's and is cleared at each launch, so the name
+      // read from it can be one the sheet no longer holds: a bag opened before
+      // the in-game callsign was typed asks for an aeroplane the feed has never
+      // heard of, and every page stays empty for the whole flight. One more
+      // read of the sheet, only while there is no aircraft to show, is cheaper
+      // than a frozen bag.
+      if (!rereadAllowed(tick)) {
+        const again = await draftCallsign(true);
+        if (again && again !== asked) {
+          tick = await (
+            await fetch(`/api/state?callsign=${encodeURIComponent(again)}`)
+          ).json();
+        }
+      }
+      // Whichever name this window is flying under is the one to remember for
+      // the next launch - only when it found an aeroplane, or a launch would
+      // remember the label that found none.
+      if (Object.keys(tick.own || {}).length) keepSeat(Object.keys(tick.own)[0]);
+      const callsign = Object.keys(tick.own || {})[0] || asked;
+      mountTablet(host, tick, meta, callsign, { open: false });
+      window.__bootSplash?.ready();
+    } catch (error) {
+      host.innerHTML = `<div class="efb-empty">Meridian 24 &middot; offline</div>`;
+      window.__bootSplash?.ready();
+      console.warn("Meridian 24: the bag could not be drawn", error);
+    } finally {
+      pulling = false;
+    }
+  }
+
+  // The clip question. The shell says when it is due; the card is the answer. A
+  // card inside a 30 px rail is no question at all, so the sheet comes out first
+  // - once, not once per poll.
+  const clipCard = document.getElementById("clipGate");
+  const clipStopChip = document.getElementById("clipStop");
+  let clipOpened = false;
+
+  function sheetOpen() {
+    return Boolean(host.querySelector(".efb-root.is-open"));
+  }
+
+  async function clipTick() {
+    const api = window.pywebview?.api;
+    if (!api || typeof api.evidence !== "function") {
+      if (clipCard) clipCard.hidden = true;
+      return;
+    }
+    let status = null;
+    try {
+      status = await api.evidence();
+    } catch {
+      status = null;
+    }
+    const ask = Boolean(status?.ask);
+    if (ask && !clipOpened && !sheetOpen() && typeof api.expand === "function") {
+      clipOpened = true;
+      try {
+        await api.expand();
+      } catch {
+        /* a rail that will not open is not a reason to drop the question */
+      }
+    }
+    if (!ask) clipOpened = false;
+    if (clipCard && ask) {
+      const path = clipCard.querySelector(".ask-path");
+      if (path && status.folder) path.textContent = status.folder;
+    }
+    if (clipCard) clipCard.hidden = !ask;
+    if (clipStopChip) clipStopChip.hidden = !status?.recording;
+  }
+
+  async function clipAnswer(name) {
+    try {
+      await window.pywebview?.api?.[name]?.();
+    } catch {
+      /* the shell is gone; the next poll says so */
+    }
+    await clipTick();
+  }
+
+  document
+    .getElementById("clipStart")
+    ?.addEventListener("click", () => clipAnswer("start_evidence"));
+  document
+    .getElementById("clipLater")
+    ?.addEventListener("click", () => clipAnswer("decline_evidence"));
+  clipStopChip?.addEventListener("click", () => clipAnswer("stop_evidence"));
+  setInterval(clipTick, 2000);
+  clipTick();
+
+  pull();
+  // The feed is polled once a second so the bag follows the aircraft smoothly.
+  setInterval(pull, 1000);
+  })();
+</script>
+</body>
+</html>

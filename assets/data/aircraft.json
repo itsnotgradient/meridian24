@@ -1,0 +1,690 @@
+[
+  {
+    "key": "a220",
+    "label": "Airbus A220",
+    "category": "Airbus",
+    "vne": 340,
+    "stall": 108,
+    "mmo": 0.82,
+    "aliases": ["Airbus A220", "A220", "A220ico", "A220-100", "A220-300", "BCS3"],
+    "flaps": [0, 8, 15, 20, 30]
+  },
+  {
+    "key": "a320",
+    "label": "Airbus A320",
+    "category": "Airbus",
+    "vne": 350,
+    "stall": 105,
+    "stallFlaps": [141, 134, 127, 120, 113],
+    "mmo": 0.82,
+    "aliases": ["Airbus A320", "A320", "A319", "A321", "A320neo", "A321neo", "32WHITE"],
+    "flaps": [0, 10, 15, 20, 40]
+  },
+  {
+    "key": "a330",
+    "label": "Airbus A330",
+    "category": "Airbus",
+    "vne": 330,
+    "stall": 115,
+    "mmo": 0.86,
+    "aliases": [
+      "Airbus A330",
+      "A330",
+      "A330-200",
+      "A330-300",
+      "A330-900",
+      "A330 MRTT",
+      "A330MRTT",
+      "BLANK33"
+    ],
+    "flaps": [0, 10, 15, 20, 35]
+  },
+  {
+    "key": "a340",
+    "label": "Airbus A340",
+    "category": "Airbus",
+    "vne": 330,
+    "stall": 118,
+    "mmo": 0.86,
+    "aliases": ["Airbus A340", "A340", "A340-200", "A340-300", "A340-500", "A340-600", "A340w"],
+    "flaps": [0, 10, 15, 20, 35]
+  },
+  {
+    "key": "a350",
+    "label": "Airbus A350",
+    "category": "Airbus",
+    "vne": 340,
+    "stall": 112,
+    "mmo": 0.89,
+    "aliases": ["Airbus A350", "A350", "A350-900", "A350-1000", "A350w"],
+    "flaps": [0, 8, 16, 24]
+  },
+  {
+    "key": "a380",
+    "label": "Airbus A380",
+    "category": "Airbus",
+    "vne": 340,
+    "stall": 125,
+    "mmo": 0.89,
+    "aliases": ["Airbus A380", "A380", "A380-800", "WhiteA380"],
+    "flaps": [0, 10, 15, 20, 30]
+  },
+  {
+    "key": "b727",
+    "label": "Boeing 727",
+    "category": "Boeing",
+    "vne": 350,
+    "stall": 108,
+    "mmo": 0.9,
+    "aliases": ["Boeing 727", "727", "727-200", "727white", "727whiteCARGO"],
+    "flaps": [0, 5, 15, 25, 30, 40]
+  },
+  {
+    "key": "b737",
+    "label": "Boeing 737",
+    "category": "Boeing",
+    "vne": 340,
+    "stall": 104,
+    "mmo": 0.82,
+    "aliases": ["Boeing 737", "737", "737-700", "737-800", "737 MAX", "737MAX", "72WH"],
+    "flaps": [0, 2, 5, 15, 30, 40]
+  },
+  {
+    "key": "b747",
+    "label": "Boeing 747",
+    "category": "Boeing",
+    "vne": 365,
+    "stall": 120,
+    "mmo": 0.92,
+    "aliases": ["Boeing 747", "747", "747-400", "747-8", "CARGW", "747F"],
+    "flaps": [0, 1, 10, 20, 25, 30]
+  },
+  {
+    "key": "b757",
+    "label": "Boeing 757",
+    "category": "Boeing",
+    "vne": 350,
+    "stall": 104,
+    "mmo": 0.86,
+    "aliases": ["Boeing 757", "757", "757-200", "757CargoW", "BLANK75"],
+    "flaps": [0, 1, 5, 15, 25, 30]
+  },
+  {
+    "key": "b767",
+    "label": "Boeing 767",
+    "category": "Boeing",
+    "vne": 360,
+    "stall": 114,
+    "mmo": 0.86,
+    "aliases": ["Boeing 767", "767", "767-300", "767CARGOW", "KC-767", "76WH"],
+    "flaps": [0, 1, 5, 15, 30]
+  },
+  {
+    "key": "b777",
+    "label": "Boeing 777",
+    "category": "Boeing",
+    "vne": 330,
+    "stall": 118,
+    "mmo": 0.87,
+    "aliases": ["Boeing 777", "777", "777-200", "777-300", "777WC", "77W"],
+    "flaps": [0, 1, 5, 15, 25, 30]
+  },
+  {
+    "key": "b787",
+    "label": "Boeing 787",
+    "category": "Boeing",
+    "vne": 350,
+    "stall": 112,
+    "mmo": 0.9,
+    "aliases": ["Boeing 787", "787", "787-8", "787-9", "787-10", "78W"],
+    "flaps": [0, 1, 5, 15, 25, 30]
+  },
+  {
+    "key": "md11",
+    "label": "McDonnell Douglas MD-11",
+    "category": "Boeing",
+    "vne": 350,
+    "stall": 118,
+    "mmo": 0.88,
+    "aliases": ["McDonnell Douglas MD-11", "MD-11", "MD11", "MD11W", "MD11WC"],
+    "flaps": [0, 10, 15, 25, 35]
+  },
+  {
+    "key": "md90",
+    "label": "McDonnell Douglas MD-90",
+    "category": "Boeing",
+    "vne": 340,
+    "stall": 104,
+    "mmo": 0.84,
+    "aliases": ["McDonnell Douglas MD-90", "MD-90", "MD90", "MD90W"],
+    "flaps": [0, 10, 15, 25]
+  },
+  {
+    "key": "atr72",
+    "label": "ATR 72",
+    "category": "Regional",
+    "vne": 250,
+    "stall": 88,
+    "mmo": null,
+    "aliases": ["ATR 72", "ATR-72", "ATR72", "ATR72F", "ATR 72-600"],
+    "flaps": [0, 15, 30]
+  },
+  {
+    "key": "q400",
+    "label": "Bombardier Q400",
+    "category": "Regional",
+    "vne": 248,
+    "stall": 84,
+    "mmo": null,
+    "aliases": ["Bombardier Q400", "Q400", "Q4w", "Dash 8", "Dash 8-400"],
+    "flaps": [0, 15, 35]
+  },
+  {
+    "key": "e190",
+    "label": "Embraer E190",
+    "category": "Regional",
+    "vne": 320,
+    "stall": 98,
+    "mmo": 0.82,
+    "aliases": ["Embraer E190", "E190", "E190-E2", "E195"],
+    "flaps": [0, 5, 10, 20]
+  },
+  {
+    "key": "crj700",
+    "label": "Bombardier CRJ700",
+    "category": "Regional",
+    "vne": 335,
+    "stall": 98,
+    "mmo": 0.85,
+    "aliases": ["Bombardier CRJ700", "CRJ700", "CRJ7", "CRJ-700", "CRJW"],
+    "flaps": [0, 8, 20, 30]
+  },
+  {
+    "key": "dhc6",
+    "label": "DHC-6 Twin Otter",
+    "category": "Regional",
+    "vne": 170,
+    "stall": 58,
+    "mmo": null,
+    "aliases": ["DHC-6 Twin Otter", "DHC-6", "DHC6", "Twin Otter", "Twinotter", "TOB"],
+    "flaps": [0, 10, 20]
+  },
+  {
+    "key": "caravan",
+    "label": "Cessna Caravan",
+    "category": "Regional",
+    "vne": 175,
+    "stall": 60,
+    "mmo": null,
+    "aliases": [
+      "Cessna Caravan",
+      "Caravan",
+      "CessnaCar",
+      "CaravanCargoicon",
+      "Caravanicon",
+      "Skydiveicon",
+      "Cessna 208"
+    ],
+    "flaps": [0, 10, 20, 30]
+  },
+  {
+    "key": "c402",
+    "label": "Cessna 402",
+    "category": "Regional",
+    "vne": 230,
+    "stall": 70,
+    "mmo": null,
+    "aliases": ["Cessna 402", "C402", "402", "402w"],
+    "flaps": [0, 10, 20, 30]
+  },
+  {
+    "key": "c172",
+    "label": "Cessna 172 Skyhawk",
+    "category": "General aviation",
+    "vne": 163,
+    "stall": 47,
+    "mmo": null,
+    "aliases": ["Cessna 172", "C172", "172", "172icon", "Cessna 172 Skyhawk"],
+    "flaps": [0, 10, 20, 30]
+  },
+  {
+    "key": "c172-float",
+    "label": "Cessna 172 Amphibian",
+    "category": "General aviation",
+    "vne": 158,
+    "stall": 47,
+    "mmo": null,
+    "aliases": ["Cessna 172 Amphibian", "172Watericon", "172 Amphibian", "C172 Amphibian"],
+    "flaps": [0, 10, 20, 30]
+  },
+  {
+    "key": "c182",
+    "label": "Cessna 182 Skylane",
+    "category": "General aviation",
+    "vne": 175,
+    "stall": 49,
+    "mmo": null,
+    "aliases": ["Cessna 182", "C182", "182", "182icon", "Cessna 182 Skylane"],
+    "flaps": [0, 10, 20, 40]
+  },
+  {
+    "key": "c182-float",
+    "label": "Cessna 182 Amphibian",
+    "category": "General aviation",
+    "vne": 165,
+    "stall": 49,
+    "mmo": null,
+    "aliases": ["Cessna 182 Amphibian", "182Watericon", "182 Amphibian", "C182 Amphibian"],
+    "flaps": [0, 10, 20, 40]
+  },
+  {
+    "key": "pa28",
+    "label": "Piper PA-28 Cherokee",
+    "category": "General aviation",
+    "vne": 160,
+    "stall": 50,
+    "mmo": null,
+    "aliases": ["Piper PA-28", "PA-28", "PA28", "Cherokee", "Piper Cherokee"],
+    "flaps": [0, 10, 25, 40]
+  },
+  {
+    "key": "cub",
+    "label": "Piper Cub",
+    "category": "General aviation",
+    "vne": 122,
+    "stall": 38,
+    "mmo": null,
+    "aliases": ["Piper Cub", "Piper J-3", "J-3 Cub", "Piper", "CIB"],
+    "flaps": [0, 15, 30]
+  },
+  {
+    "key": "extra300",
+    "label": "Extra 300S",
+    "category": "General aviation",
+    "vne": 220,
+    "stall": 56,
+    "mmo": null,
+    "aliases": ["Extra 300S", "Extra 300", "EXTRA300S", "Extra"],
+    "flaps": [0]
+  },
+  {
+    "key": "sf50",
+    "label": "Cirrus Vision SF50",
+    "category": "Business",
+    "vne": 250,
+    "stall": 67,
+    "mmo": null,
+    "aliases": ["Cirrus Vision SF50", "Cirrus SF50", "SF50", "Vision Jet", "13349278477"],
+    "flaps": [0, 15, 30]
+  },
+  {
+    "key": "learjet",
+    "label": "Bombardier Learjet 45",
+    "category": "Business",
+    "vne": 350,
+    "stall": 98,
+    "mmo": 0.81,
+    "aliases": ["Bombardier Learjet 45", "Learjet 45", "Learjet", "Leajetw", "LEAJET"],
+    "flaps": [0, 8, 20, 40]
+  },
+  {
+    "key": "c17",
+    "label": "Boeing C-17 Globemaster III",
+    "category": "Military",
+    "vne": 350,
+    "stall": 105,
+    "mmo": 0.825,
+    "aliases": ["Boeing C-17", "C-17", "C17", "Globemaster"],
+    "flaps": [0, 10, 20, 30, 40, 50]
+  },
+  {
+    "key": "c130",
+    "label": "Lockheed C-130 Hercules",
+    "category": "Military",
+    "vne": 320,
+    "stall": 85,
+    "mmo": 0.59,
+    "aliases": ["Lockheed C-130", "C-130", "C130", "C130 Preview", "Hercules", "KC-130J"],
+    "flaps": [0, 4, 7, 11, 14, 18]
+  },
+  {
+    "key": "p8",
+    "label": "Boeing P-8 Poseidon",
+    "category": "Military",
+    "vne": 340,
+    "stall": 104,
+    "mmo": 0.82,
+    "aliases": ["Boeing P-8", "P-8 Poseidon", "P-8 Posedion", "P-8", "Poseidon"],
+    "flaps": [0, 2, 5, 15, 30, 40]
+  },
+  {
+    "key": "e3",
+    "label": "E-3 Sentry AWACS",
+    "category": "Military",
+    "vne": 330,
+    "stall": 110,
+    "mmo": 0.84,
+    "aliases": ["E-3 Sentry", "E-3", "E3", "AWACS", "Sentry"],
+    "flaps": [0, 10, 20, 30, 40]
+  },
+  {
+    "key": "ec18",
+    "label": "EC-18B ARIA",
+    "category": "Military",
+    "vne": 350,
+    "stall": 110,
+    "mmo": 0.84,
+    "aliases": ["EC-18B ARIA", "EC-18", "Bignose", "ARIA"],
+    "flaps": [0, 10, 20, 30, 40]
+  },
+  {
+    "key": "b2",
+    "label": "B-2 Spirit",
+    "category": "Military",
+    "vne": 475,
+    "stall": 130,
+    "mmo": 0.95,
+    "aliases": ["B-2 Spirit", "B-2", "B2", "Spirit"],
+    "flaps": [0]
+  },
+  {
+    "key": "f14",
+    "label": "F-14 Tomcat",
+    "category": "Military",
+    "vne": 800,
+    "stall": 125,
+    "mmo": 2.34,
+    "aliases": ["F-14 Tomcat", "F-14", "F14", "F14SP", "Tomcat"],
+    "flaps": [0, 10, 20]
+  },
+  {
+    "key": "f15",
+    "label": "F-15E Strike Eagle",
+    "category": "Military",
+    "vne": 800,
+    "stall": 130,
+    "mmo": 2.5,
+    "aliases": ["F-15E", "F-15", "F15", "Strike Eagle"],
+    "flaps": [0, 10, 20]
+  },
+  {
+    "key": "f16",
+    "label": "F-16 Fighting Falcon",
+    "category": "Military",
+    "vne": 800,
+    "stall": 130,
+    "mmo": 2.05,
+    "aliases": ["F-16", "F16", "Fighting Falcon", "Viper"],
+    "flaps": [0, 7, 20]
+  },
+  {
+    "key": "fa18",
+    "label": "F/A-18 Super Hornet",
+    "category": "Military",
+    "vne": 750,
+    "stall": 125,
+    "mmo": 1.8,
+    "aliases": ["F/A-18", "FA-18", "F18", "Super Hornet", "Standardf18"],
+    "flaps": [0, 15, 30, 45]
+  },
+  {
+    "key": "f22",
+    "label": "F-22 Raptor",
+    "category": "Military",
+    "vne": 800,
+    "stall": 130,
+    "mmo": 2.25,
+    "aliases": ["F-22", "F22", "Raptor"],
+    "flaps": [0, 20, 40]
+  },
+  {
+    "key": "f35",
+    "label": "F-35B Lightning II",
+    "category": "Military",
+    "vne": 750,
+    "stall": 130,
+    "mmo": 1.6,
+    "aliases": ["F-35", "F35", "Lightning II", "Defaultf35"],
+    "flaps": [0, 40]
+  },
+  {
+    "key": "eurofighter",
+    "label": "Eurofighter Typhoon",
+    "category": "Military",
+    "vne": 750,
+    "stall": 130,
+    "mmo": 2.0,
+    "aliases": ["Eurofighter", "Typhoon", "EurofighterPreview"],
+    "flaps": [0]
+  },
+  {
+    "key": "su27",
+    "label": "Sukhoi Su-27",
+    "category": "Military",
+    "vne": 750,
+    "stall": 130,
+    "mmo": 2.35,
+    "aliases": ["Sukhoi Su-27", "Su-27", "SU27", "Flanker"],
+    "flaps": [0, 10, 20]
+  },
+  {
+    "key": "su57",
+    "label": "Sukhoi Su-57",
+    "category": "Military",
+    "vne": 750,
+    "stall": 130,
+    "mmo": 2.0,
+    "aliases": ["Sukhoi Su-57", "Su-57", "SU57", "Felon", "SU-57 Grey Splinter"],
+    "flaps": [0, 10, 20, 30]
+  },
+  {
+    "key": "hawk",
+    "label": "Hawk T1",
+    "category": "Military",
+    "vne": 550,
+    "stall": 95,
+    "mmo": 1.2,
+    "aliases": ["Hawk T1", "Hawk", "T1B", "Red Arrows"],
+    "flaps": [0, 10, 25, 40]
+  },
+  {
+    "key": "a10",
+    "label": "A-10 Warthog",
+    "category": "Military",
+    "vne": 450,
+    "stall": 110,
+    "mmo": null,
+    "aliases": ["A-10 Warthog", "A-10", "A10", "Warthog", "Thunderbolt II"],
+    "flaps": [0, 7, 20]
+  },
+  {
+    "key": "f4",
+    "label": "F-4 Phantom II",
+    "category": "Military",
+    "vne": 750,
+    "stall": 145,
+    "mmo": 2.23,
+    "aliases": ["F-4 Phantom", "F-4", "F4", "Phantom"],
+    "flaps": [0, 35]
+  },
+  {
+    "key": "eel",
+    "label": "English Electric Lightning",
+    "category": "Military",
+    "vne": 650,
+    "stall": 150,
+    "mmo": 2.0,
+    "aliases": ["English Electric Lightning", "Lightning", "EEL", "EELsilver"],
+    "flaps": [0, 25]
+  },
+  {
+    "key": "vulcan",
+    "label": "Avro Vulcan",
+    "category": "Military",
+    "vne": 375,
+    "stall": 120,
+    "mmo": 0.92,
+    "aliases": ["Avro Vulcan", "Vulcan", "AVROV"],
+    "flaps": [0]
+  },
+  {
+    "key": "harrier",
+    "label": "Hawker Harrier",
+    "category": "Military",
+    "vne": 575,
+    "stall": 100,
+    "mmo": 0.93,
+    "aliases": ["Hawker Harrier", "Harrier", "HaRRier"],
+    "flaps": [0, 25, 60]
+  },
+  {
+    "key": "sr71",
+    "label": "Lockheed SR-71 Blackbird",
+    "category": "Military",
+    "vne": 450,
+    "stall": 175,
+    "mmo": 3.32,
+    "aliases": ["SR-71", "SR71", "Blackbird"],
+    "flaps": [0]
+  },
+  {
+    "key": "mig15",
+    "label": "MiG-15",
+    "category": "Historic",
+    "vne": 580,
+    "stall": 115,
+    "mmo": 0.92,
+    "aliases": ["MiG-15", "MIG15", "MiGSilver", "MiG"],
+    "flaps": [0, 20, 35]
+  },
+  {
+    "key": "dr1",
+    "label": "Fokker Dr.I",
+    "category": "Historic",
+    "vne": 105,
+    "stall": 45,
+    "mmo": null,
+    "aliases": ["Fokker Dr.I", "Fokker Dr1", "Dr1", "Fokker", "Triplane"],
+    "flaps": [0]
+  },
+  {
+    "key": "a6m",
+    "label": "A6M Zero",
+    "category": "Historic",
+    "vne": 305,
+    "stall": 60,
+    "mmo": null,
+    "aliases": ["A6M Zero", "A6M", "Zero"],
+    "flaps": [0, 15, 30]
+  },
+  {
+    "key": "hurricane",
+    "label": "Hawker Hurricane",
+    "category": "Historic",
+    "vne": 340,
+    "stall": 65,
+    "mmo": null,
+    "aliases": ["Hawker Hurricane", "Hurricane"],
+    "flaps": [0, 15, 30, 45]
+  },
+  {
+    "key": "p51",
+    "label": "P-51 Mustang",
+    "category": "Historic",
+    "vne": 435,
+    "stall": 75,
+    "mmo": null,
+    "aliases": ["P-51 Mustang", "P-51", "P51", "Mustang"],
+    "flaps": [0, 20, 40]
+  },
+  {
+    "key": "f4u",
+    "label": "F4U Corsair",
+    "category": "Historic",
+    "vne": 375,
+    "stall": 75,
+    "mmo": null,
+    "aliases": ["F4U Corsair", "F4U", "Corsair"],
+    "flaps": [0, 15, 30, 45]
+  },
+  {
+    "key": "p38",
+    "label": "P-38 Lightning",
+    "category": "Historic",
+    "vne": 430,
+    "stall": 75,
+    "mmo": null,
+    "aliases": ["P-38 Lightning", "P-38", "P38", "P38NeoSil"],
+    "flaps": [0, 15, 30, 45]
+  },
+  {
+    "key": "b29",
+    "label": "Boeing B-29 Superfortress",
+    "category": "Historic",
+    "vne": 305,
+    "stall": 95,
+    "mmo": null,
+    "aliases": ["B-29 Superfortress", "B-29", "B29", "Superfortress"],
+    "flaps": [0, 15, 30]
+  },
+  {
+    "key": "wright",
+    "label": "Wright Flyer",
+    "category": "Historic",
+    "vne": 30,
+    "stall": 18,
+    "mmo": null,
+    "aliases": ["Wright Brothers Plane", "Wright Flyer", "Wright", "WRIGHT"],
+    "flaps": [0]
+  },
+  {
+    "key": "concorde",
+    "label": "Concorde",
+    "category": "Special",
+    "vne": 530,
+    "stall": 150,
+    "mmo": 2.04,
+    "aliases": ["Concorde", "CWN1"],
+    "flaps": [0]
+  },
+  {
+    "key": "beluga",
+    "label": "Airbus BelugaXL",
+    "category": "Special",
+    "vne": 300,
+    "stall": 110,
+    "mmo": 0.7,
+    "aliases": ["Airbus BelugaXL", "BelugaXL", "Beluga", "Beluga1"],
+    "flaps": [0, 10, 15, 20, 30]
+  },
+  {
+    "key": "dreamlifter",
+    "label": "Boeing Dreamlifter",
+    "category": "Special",
+    "vne": 300,
+    "stall": 118,
+    "mmo": 0.82,
+    "aliases": ["Boeing Dreamlifter", "Dreamlifter", "DREAMLIFTER"],
+    "flaps": [0, 1, 10, 20, 25, 30]
+  },
+  {
+    "key": "an225",
+    "label": "Antonov An-225",
+    "category": "Special",
+    "vne": 300,
+    "stall": 120,
+    "mmo": 0.77,
+    "aliases": ["Antonov An-225", "An-225", "An 225", "AN-225", "AN-225SelectionIcon", "Mriya"],
+    "flaps": [0, 15, 20, 25, 30, 40]
+  },
+  {
+    "key": "an22",
+    "label": "Antonov An-22",
+    "category": "Special",
+    "vne": 400,
+    "stall": 95,
+    "mmo": null,
+    "aliases": ["Antonov An-22", "An-22", "An 22", "AN22", "AN22 PTFS", "Antei"],
+    "flaps": [0, 15, 20, 25]
+  }
+]

@@ -1,0 +1,6 @@
+aiohttp>=3.9
+pywebview>=6.1
+sounddevice>=0.5
+mss>=9
+imageio-ffmpeg>=0.5
+piper-tts>=1.9

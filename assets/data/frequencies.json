@@ -1,0 +1,197 @@
+[
+  {
+    "ident": "ATC24_VC",
+    "khz": 23456,
+    "channel": "discord://discord.com/channels/919656909563371600/1453388404954763409"
+  },
+  {
+    "ident": "STAFF_VC",
+    "khz": 21500,
+    "channel": "discord://discord.com/channels/919656909563371600/1409262754342244496"
+  },
+  {
+    "ident": "IBAR_TWR",
+    "khz": 18750,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260849344024697"
+  },
+  {
+    "ident": "IBCC",
+    "khz": 28600,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260864716144660"
+  },
+  {
+    "ident": "IBLT_TWR",
+    "khz": 20250,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260318441603112"
+  },
+  {
+    "ident": "IBRD_TWR",
+    "khz": 18350,
+    "channel": "discord://discord.com/channels/919656909563371600/1444058256052846674"
+  },
+  {
+    "ident": "IBTH_TWR",
+    "khz": 18600,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260903232180277"
+  },
+  {
+    "ident": "ICCC",
+    "khz": 26300,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260679193694320"
+  },
+  {
+    "ident": "IDCS_TWR",
+    "khz": 18250,
+    "channel": "discord://discord.com/channels/919656909563371600/1409261335425843311"
+  },
+  {
+    "ident": "IGAR_TWR",
+    "khz": 25600,
+    "channel": "discord://discord.com/channels/919656909563371600/1409259714193129655"
+  },
+  {
+    "ident": "IGCC",
+    "khz": 26750,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260603884961913"
+  },
+  {
+    "ident": "IHEN_TWR",
+    "khz": 30250,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260822940881098"
+  },
+  {
+    "ident": "IIAB_TWR",
+    "khz": 27250,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260797871526039"
+  },
+  {
+    "ident": "IJAF_TWR",
+    "khz": 19100,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260976364326932"
+  },
+  {
+    "ident": "IKFL_GND",
+    "khz": 21750,
+    "channel": "discord://discord.com/channels/919656909563371600/1537908364573675633"
+  },
+  {
+    "ident": "IKFL_TWR",
+    "khz": 18300,
+    "channel": "discord://discord.com/channels/919656909563371600/1494492452587831448"
+  },
+  {
+    "ident": "ILAR_GND",
+    "khz": 19400,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260740787048520"
+  },
+  {
+    "ident": "ILAR_TWR",
+    "khz": 21200,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260714610135243"
+  },
+  {
+    "ident": "ILKL_TWR",
+    "khz": 20150,
+    "channel": "discord://discord.com/channels/919656909563371600/1409261144413048922"
+  },
+  {
+    "ident": "IMLR_TWR",
+    "khz": 33850,
+    "channel": "discord://discord.com/channels/919656909563371600/1409259671096791110"
+  },
+  {
+    "ident": "IOCC",
+    "khz": 32300,
+    "channel": "discord://discord.com/channels/919656909563371600/1537908168716324994"
+  },
+  {
+    "ident": "IPAP_TWR",
+    "khz": 19900,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260770113355776"
+  },
+  {
+    "ident": "IPCC",
+    "khz": 35250,
+    "channel": "discord://discord.com/channels/919656909563371600/1409261040360755331"
+  },
+  {
+    "ident": "IPPH_GND",
+    "khz": 21700,
+    "channel": "discord://discord.com/channels/919656909563371600/1409261121096912936"
+  },
+  {
+    "ident": "IPPH_TWR",
+    "khz": 27400,
+    "channel": "discord://discord.com/channels/919656909563371600/1409261095780089917"
+  },
+  {
+    "ident": "IRFD_GND",
+    "khz": 20400,
+    "channel": "discord://discord.com/channels/919656909563371600/1537907464291487907"
+  },
+  {
+    "ident": "IRFD_TWR",
+    "khz": 18100,
+    "channel": "discord://discord.com/channels/919656909563371600/1409259574162358292"
+  },
+  {
+    "ident": "IRCC",
+    "khz": 24850,
+    "channel": "discord://discord.com/channels/919656909563371600/1409259489580023898"
+  },
+  {
+    "ident": "ISAU_TWR",
+    "khz": 18200,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260523018522704"
+  },
+  {
+    "ident": "ISCC",
+    "khz": 27825,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260557097238538"
+  },
+  {
+    "ident": "ISCM_TWR",
+    "khz": 21300,
+    "channel": "discord://discord.com/channels/919656909563371600/1409261001442070540"
+  },
+  {
+    "ident": "ISKP_TWR",
+    "khz": 23250,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260942658895942"
+  },
+  {
+    "ident": "ITEY_TWR",
+    "khz": 19425,
+    "channel": "discord://discord.com/channels/919656909563371600/1494511321847431221"
+  },
+  {
+    "ident": "ITKO_GND",
+    "khz": 18225,
+    "channel": "discord://discord.com/channels/919656909563371600/1409261183877255199"
+  },
+  {
+    "ident": "ITKO_TWR",
+    "khz": 18800,
+    "channel": "discord://discord.com/channels/919656909563371600/1409261115950497882"
+  },
+  {
+    "ident": "ITRC_TWR",
+    "khz": 19150,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260436020527266"
+  },
+  {
+    "ident": "IZCC",
+    "khz": 25650,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260891442118877"
+  },
+  {
+    "ident": "IZOL_GND",
+    "khz": 21900,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260950791393381"
+  },
+  {
+    "ident": "IZOL_TWR",
+    "khz": 18700,
+    "channel": "discord://discord.com/channels/919656909563371600/1409260919220863169"
+  }
+]

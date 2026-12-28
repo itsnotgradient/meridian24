@@ -1,0 +1,294 @@
+{
+ "source": {
+  "name": "AeroNav approach charts",
+  "index": "charts/aeronav/index.json",
+  "method": "The glideslope angle and TCH are read from each plate's profile view by tools/extract_approaches.py (OCR); the runway course comes from the runway designator, which in this world matches the strip's orientation.",
+  "note": "A runway with no entry here gets no glideslope path and therefore no Mode 5 callout: a made-up angle would warn about a descent the chart never published."
+ },
+ "tchDefault": 50,
+ "runways": {
+  "IBTH": {
+   "09": {
+    "angle": 3.0,
+    "tch": 45,
+    "chart": "IBTH/APP_11_1_ILS_RWY_9.png",
+    "chartId": "11-1",
+    "title": "ILS RWY 9",
+    "kind": "ILS"
+   },
+   "27": {
+    "angle": 3.0,
+    "tch": 45,
+    "chart": "IBTH/APP_11_2_ILS_RWY_27.png",
+    "chartId": "11-2",
+    "title": "ILS RWY 27",
+    "kind": "ILS"
+   }
+  },
+  "IIAB": {
+   "09L": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "IIAB/APP_31_1_ILS_OR_LOC_RWY_9L.png",
+    "chartId": "31-1",
+    "title": "ILS OR LOC RWY 9L",
+    "kind": "ILS"
+   },
+   "27R": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "IIAB/APP_31_2_ILS_OR_LOC_RWY_27R.png",
+    "chartId": "31-2",
+    "title": "ILS OR LOC RWY 27R",
+    "kind": "ILS"
+   }
+  },
+  "IMLR": {
+   "07": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "IMLR/APP_21_1_ILS_OR_LOC_RWY_7.png",
+    "chartId": "21-1",
+    "title": "ILS OR LOC RWY 7",
+    "kind": "ILS",
+    "alsoOn": [
+     {
+      "chartId": "22-1",
+      "angle": 3.0,
+      "kind": "GPS"
+     }
+    ]
+   },
+   "25": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "IMLR/APP_21_2_ILS_OR_LOC_RWY_25.png",
+    "chartId": "21-2",
+    "title": "ILS OR LOC RWY 25",
+    "kind": "ILS",
+    "alsoOn": [
+     {
+      "chartId": "22-2",
+      "angle": 3.0,
+      "kind": "GPS"
+     }
+    ]
+   }
+  },
+  "IPAP": {
+   "17": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "IPAP/APP_21_1_ILS_OR_LOC_RWY_17.png",
+    "chartId": "21-1",
+    "title": "ILS OR LOC RWY 17",
+    "kind": "ILS"
+   },
+   "35": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "IPAP/APP_21_2_ILS_OR_LOC_RWY_35.png",
+    "chartId": "21-2",
+    "title": "ILS OR LOC RWY 35",
+    "kind": "ILS"
+   }
+  },
+  "IPPH": {
+   "11": {
+    "angle": 3.0,
+    "tch": 50,
+    "chart": "IPPH/APP_11_1_ILS_OR_LOC_RWY_11.png",
+    "chartId": "11-1",
+    "title": "ILS OR LOC RWY 11",
+    "kind": "ILS",
+    "tchFrom": "default"
+   },
+   "29": {
+    "angle": 3.0,
+    "tch": 50,
+    "chart": "IPPH/APP_12_20_RNAV_RNP_Z_RWY_29.png",
+    "chartId": "12-20",
+    "title": "RNAV (RNP) Z RWY 29",
+    "kind": "RNP",
+    "alsoOn": [
+     {
+      "chartId": "11-3",
+      "angle": 3.5,
+      "kind": "LDA"
+     },
+     {
+      "chartId": "11-4",
+      "angle": 3.5,
+      "kind": "LDA"
+     }
+    ],
+    "tchFrom": "default"
+   },
+   "33": {
+    "angle": 6.59,
+    "tch": 50,
+    "chart": "IPPH/APP_12_40_GLS_RWY_33.png",
+    "chartId": "12-40",
+    "title": "GLS RWY 33",
+    "kind": "GLS",
+    "tchFrom": "default"
+   }
+  },
+  "IRFD": {
+   "07C": {
+    "angle": 3.0,
+    "tch": 50,
+    "chart": "IRFD/APP_13_1_VOR_GPS_RWY_7L_C.png",
+    "chartId": "13-1",
+    "title": "VOR GPS RWY 7L/C",
+    "kind": "GPS",
+    "alsoOn": [
+     {
+      "chartId": "12-2",
+      "angle": 5.5,
+      "kind": "RNP"
+     }
+    ],
+    "tchFrom": "default"
+   },
+   "07L": {
+    "angle": 3.0,
+    "tch": 50,
+    "chart": "IRFD/APP_13_1_VOR_GPS_RWY_7L_C.png",
+    "chartId": "13-1",
+    "title": "VOR GPS RWY 7L/C",
+    "kind": "GPS",
+    "alsoOn": [
+     {
+      "chartId": "12-3",
+      "angle": 5.5,
+      "kind": "RNP"
+     }
+    ],
+    "tchFrom": "default"
+   },
+   "07R": {
+    "angle": 3.0,
+    "tch": 50,
+    "chart": "IRFD/APP_12_1_RNAV_RNP_RWY_7R.png",
+    "chartId": "12-1",
+    "title": "RNAV (RNP) RWY 7R",
+    "kind": "RNP",
+    "tchFrom": "default"
+   },
+   "25C": {
+    "angle": 3.0,
+    "tch": 50,
+    "chart": "IRFD/APP_11_2_ILS_OR_LOC_RWY_25C.png",
+    "chartId": "11-2",
+    "title": "ILS OR LOC RWY 25C",
+    "kind": "ILS",
+    "alsoOn": [
+     {
+      "chartId": "11-2A",
+      "angle": 3.0,
+      "kind": "ILS"
+     }
+    ],
+    "tchFrom": "default"
+   },
+   "25L": {
+    "angle": 3.0,
+    "tch": 50,
+    "chart": "IRFD/APP_11_1_ILS_OR_LOC_RWY_25L.png",
+    "chartId": "11-1",
+    "title": "ILS OR LOC RWY 25L",
+    "kind": "ILS",
+    "tchFrom": "default"
+   },
+   "25R": {
+    "angle": 3.0,
+    "tch": 50,
+    "chart": "IRFD/APP_11_3_ILS_OR_LOC_RWY_25R.png",
+    "chartId": "11-3",
+    "title": "ILS OR LOC RWY 25R",
+    "kind": "ILS",
+    "tchFrom": "default"
+   }
+  },
+  "ISAU": {
+   "08": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "ISAU/APP_11_1_ILS_OR_LOC_RWY_8.png",
+    "chartId": "11-1",
+    "title": "ILS OR LOC RWY 8",
+    "kind": "ILS",
+    "alsoOn": [
+     {
+      "chartId": "12-1",
+      "angle": 3.0,
+      "kind": "GPS"
+     }
+    ]
+   },
+   "26": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "ISAU/APP_11_2_ILS_OR_LOC_RWY_26.png",
+    "chartId": "11-2",
+    "title": "ILS OR LOC RWY 26",
+    "kind": "ILS",
+    "alsoOn": [
+     {
+      "chartId": "12-2",
+      "angle": 3.0,
+      "kind": "GPS"
+     }
+    ]
+   }
+  },
+  "ITKO": {
+   "13": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "ITKO/APP_11_1_ILS_OR_LOC_RWY_13.png",
+    "chartId": "11-1",
+    "title": "ILS OR LOC RWY 13",
+    "kind": "ILS",
+    "alsoOn": [
+     {
+      "chartId": "12-1",
+      "angle": 3.0,
+      "kind": "RNP"
+     }
+    ]
+   },
+   "20": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "ITKO/APP_11_2_ILS_OR_LOC_RWY_20.png",
+    "chartId": "11-2",
+    "title": "ILS OR LOC RWY 20",
+    "kind": "ILS",
+    "alsoOn": [
+     {
+      "chartId": "12-2",
+      "angle": 3.0,
+      "kind": "RNP"
+     }
+    ]
+   },
+   "31": {
+    "angle": 3.0,
+    "tch": 40,
+    "chart": "ITKO/APP_11_3_ILS_OR_LOC_RWY_31.png",
+    "chartId": "11-3",
+    "title": "ILS OR LOC RWY 31",
+    "kind": "ILS",
+    "alsoOn": [
+     {
+      "chartId": "12-40",
+      "angle": 3.0,
+      "kind": "GLS"
+     }
+    ]
+   }
+  }
+ }
+}

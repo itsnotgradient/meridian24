@@ -1,0 +1,14 @@
+# Personal pilot data written by the app in source mode.
+assets/data/draft.json
+assets/data/flights.json
+assets/data/notepad.json
+assets/data/notes.json
+assets/data/plans.json
+assets/data/skyart.json
+
+# Raw chart source files used only to rebuild the ground charts.
+assets/charts/.source/
+
+# Python caches.
+__pycache__/
+*.pyc

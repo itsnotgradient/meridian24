@@ -1,0 +1,193 @@
+{
+ "IHEN": [
+  {
+   "runway": "17/35",
+   "length": "357m/1170ft",
+   "surface": "concrete/asphalt"
+  }
+ ],
+ "ILAR": [
+  {
+   "runway": "09/27",
+   "length": "1023m/3355ft",
+   "surface": "concrete/asphalt"
+  }
+ ],
+ "IIAB": [
+  {
+   "runway": "09L/27R",
+   "length": "1319m/4329ft",
+   "surface": "concrete/asphalt"
+  },
+  {
+   "runway": "09R/27L",
+   "length": "1319m/4329ft",
+   "surface": "concrete/asphalt"
+  }
+ ],
+ "IPAP": [
+  {
+   "runway": "17/35",
+   "length": "1038m/3404ft",
+   "surface": "concrete/asphalt"
+  }
+ ],
+ "IKFL": [
+  {
+   "runway": "16/34",
+   "length": "1058m/3471ft",
+   "surface": "concrete/asphalt"
+  },
+  {
+   "runway": "07/25",
+   "length": "1058m/3471ft",
+   "surface": "concrete/asphalt"
+  }
+ ],
+ "ITEY": [
+  {
+   "runway": "13/31",
+   "length": "423m/1387ft",
+   "surface": "concrete"
+  }
+ ],
+ "IJAF": [
+  {
+   "runway": "07/25",
+   "length": "694m/2,278ft",
+   "surface": "Concrete/Asphalt"
+  }
+ ],
+ "IZOL": [
+  {
+   "runway": "10/28",
+   "length": "1333m/4,375ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "ISCM": [
+  {
+   "runway": "13/31",
+   "length": "552m/1,812ft",
+   "surface": "Concrete/Asphalt"
+  }
+ ],
+ "IBRD": [
+  {
+   "runway": "08/26",
+   "length": "347m/1,137ft",
+   "surface": "Grass"
+  }
+ ],
+ "IDCS": [
+  {
+   "runway": "07/25",
+   "length": "229m/750ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "ITKO": [
+  {
+   "runway": "13/31",
+   "length": "1,478m/4,850ft",
+   "surface": "Asphalt"
+  },
+  {
+   "runway": "02/20",
+   "length": "1,144m/3,754ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "ILKL": [
+  {
+   "runway": "09/27",
+   "length": "397m/1,303ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "IPPH": [
+  {
+   "runway": "11/29",
+   "length": "1,333m/4,375ft",
+   "surface": "Asphalt/Concrete"
+  },
+  {
+   "runway": "15/33",
+   "length": "1,116m/3,660ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "IGAR": [
+  {
+   "runway": "04/22",
+   "length": "908m/2,980ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "IBLT": [
+  {
+   "runway": "01/19",
+   "length": "420m/1,378ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "IRFD": [
+  {
+   "runway": "07R/25L",
+   "length": "1,194m/3,917ft",
+   "surface": "Asphalt/Concrete"
+  },
+  {
+   "runway": "07C/25C",
+   "length": "1,122m/3,680ft",
+   "surface": "Asphalt/Concrete"
+  },
+  {
+   "runway": "07L/25R",
+   "length": "1,039m/3,408ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "IMLR": [
+  {
+   "runway": "07/25",
+   "length": "913m/2,997ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "ITRC": [
+  {
+   "runway": "18/36",
+   "length": "392m/1,286ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "IBTH": [
+  {
+   "runway": "09/27",
+   "length": "472m/1,547ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "IUFO": [
+  {
+   "runway": "09/27",
+   "length": "168m/551ft",
+   "surface": "Grass"
+  }
+ ],
+ "ISAU": [
+  {
+   "runway": "08/26",
+   "length": "778m/2,554ft",
+   "surface": "Asphalt/Concrete"
+  }
+ ],
+ "ISKP": [
+  {
+   "runway": "05/23",
+   "length": "194m/636ft",
+   "surface": "Grass"
+  }
+ ]
+}

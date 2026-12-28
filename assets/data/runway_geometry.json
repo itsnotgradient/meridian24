@@ -1,0 +1,246 @@
+{
+ "source": "assets/maps/<ICAO>/GROUND.svg runway outlines and stroked centrelines, measured in the chart's own units (the same frame the map draws the ground chart in)",
+ "units": "x and y in chart units times 100; heading degrees clockwise from north, at the first designator's end; lengthFt and widthFt measured from the drawn pavement",
+ "runways": {
+  "IBLT": {
+   "01/19": {
+    "x": -11240,
+    "y": 17511,
+    "heading": 13.9,
+    "lengthFt": 1452,
+    "widthFt": 84.0
+   }
+  },
+  "IBRD": {
+   "08/26": {
+    "x": -1447,
+    "y": -38911,
+    "heading": 80.0,
+    "lengthFt": 1113,
+    "widthFt": 69.4
+   }
+  },
+  "IBTH": {
+   "09/27": {
+    "x": 5756,
+    "y": -4501,
+    "heading": 90.0,
+    "lengthFt": 1556,
+    "widthFt": 60.0
+   }
+  },
+  "IDCS": {
+   "07/25": {
+    "x": -4910,
+    "y": -44973,
+    "heading": 72.9,
+    "lengthFt": 763,
+    "widthFt": 62.5
+   }
+  },
+  "IGAR": {
+   "04/22": {
+    "x": -16324,
+    "y": 23732,
+    "heading": 42.1,
+    "lengthFt": 2856,
+    "widthFt": 178.5
+   }
+  },
+  "IHEN": {
+   "17/35": {
+    "x": 17130,
+    "y": 41190,
+    "heading": 172.0,
+    "lengthFt": 1206,
+    "widthFt": 110.0
+   }
+  },
+  "IIAB": {
+   "09L/27R": {
+    "x": 23203,
+    "y": 40654,
+    "heading": 95.0,
+    "lengthFt": 4329,
+    "widthFt": 154.0
+   },
+   "09R/27L": {
+    "x": 23228,
+    "y": 40364,
+    "heading": 95.0,
+    "lengthFt": 4329,
+    "widthFt": 235.3
+   }
+  },
+  "IJAF": {
+   "07/25": {
+    "x": 46143,
+    "y": 215,
+    "heading": 70.9,
+    "lengthFt": 2302,
+    "widthFt": 165.6
+   }
+  },
+  "IKFL": {
+   "07/25": {
+    "x": -43286,
+    "y": -1620,
+    "heading": 67.0,
+    "lengthFt": 3472,
+    "widthFt": 155.1
+   },
+   "16/34": {
+    "x": -42890,
+    "y": -1555,
+    "heading": 157.0,
+    "lengthFt": 3473,
+    "widthFt": 155.1
+   }
+  },
+  "ILAR": {
+   "09/27": {
+    "x": 21259,
+    "y": 32419,
+    "heading": 63.9,
+    "lengthFt": 3663,
+    "widthFt": 85.4
+   }
+  },
+  "ILKL": {
+   "09/27": {
+    "x": 22590,
+    "y": -16515,
+    "heading": 88.9,
+    "lengthFt": 1314,
+    "widthFt": 67.6
+   }
+  },
+  "IMLR": {
+   "07/25": {
+    "x": -19450,
+    "y": 14816,
+    "heading": 66.0,
+    "lengthFt": 3156,
+    "widthFt": 125.8
+   }
+  },
+  "IPAP": {
+   "17/35": {
+    "x": 31722,
+    "y": 34312,
+    "heading": 173.9,
+    "lengthFt": 3409,
+    "widthFt": 88.6
+   }
+  },
+  "IPPH": {
+   "11/29": {
+    "x": 18527,
+    "y": -20331,
+    "heading": 111.0,
+    "lengthFt": 4479,
+    "widthFt": 154.0
+   },
+   "15/33": {
+    "x": 18114,
+    "y": -20581,
+    "heading": 151.0,
+    "lengthFt": 3849,
+    "widthFt": 154.0
+   }
+  },
+  "IRFD": {
+   "07R/25L": {
+    "x": -3017,
+    "y": 20501,
+    "heading": 67.0,
+    "lengthFt": 3967,
+    "widthFt": 155.7
+   },
+   "07L/25R": {
+    "x": -3450,
+    "y": 19955,
+    "heading": 67.0,
+    "lengthFt": 3431,
+    "widthFt": 155.7
+   },
+   "07C/25C": {
+    "x": -2204,
+    "y": 19748,
+    "heading": 67.0,
+    "lengthFt": 3695,
+    "widthFt": 155.5
+   }
+  },
+  "ISAU": {
+   "08/26": {
+    "x": -46107,
+    "y": 27523,
+    "heading": 84.9,
+    "lengthFt": 2505,
+    "widthFt": 144.0
+   }
+  },
+  "ISCM": {
+   "13/31": {
+    "x": 36079,
+    "y": -5009,
+    "heading": 126.2,
+    "lengthFt": 1813,
+    "widthFt": 62.2
+   }
+  },
+  "ISKP": {
+   "05/23": {
+    "x": 25444,
+    "y": 13157,
+    "heading": 51.1,
+    "lengthFt": 634,
+    "widthFt": 40.0
+   }
+  },
+  "ITEY": {
+   "13/31": {
+    "x": -41561,
+    "y": -9271,
+    "heading": 133.0,
+    "lengthFt": 1068,
+    "widthFt": 71.7
+   }
+  },
+  "ITKO": {
+   "02/20": {
+    "x": -6649,
+    "y": -31670,
+    "heading": 20.1,
+    "lengthFt": 3765,
+    "widthFt": 90.8
+   },
+   "13/31": {
+    "x": -8434,
+    "y": -32921,
+    "heading": 128.1,
+    "lengthFt": 4858,
+    "widthFt": 88.2
+   }
+  },
+  "ITRC": {
+   "18/36": {
+    "x": -2115,
+    "y": 30355,
+    "heading": 180.4,
+    "lengthFt": 1292,
+    "widthFt": 127.9
+   }
+  },
+  "IZOL": {
+   "10/28": {
+    "x": 44752,
+    "y": 3299,
+    "heading": 106.0,
+    "lengthFt": 4828,
+    "widthFt": 163.2
+   }
+  }
+ }
+}

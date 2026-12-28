@@ -1,0 +1,26 @@
+{
+  "source": "assets/charts/aeronav/ENROUTE/ENR611_ENROUTE_CHART_AIRWAYS.png",
+  "airways": [
+    {"id": "T1", "paths": [["ITKO", "COC", "WELLS", "KELLA", "ROSMO", "NJF"]]},
+    {"id": "T1N", "paths": [["ITKO", "KNIFE", "TINDR", "SISTA", "ROSMO"], ["ITKO", "KNIFE", "TINDR", "PER"]]},
+    {"id": "T2", "paths": [["PER", "STRAX", "ROM"]]},
+    {"id": "T2N", "paths": [["ORG", "CAMEL", "CAWZE", "CLR", "ILAR"]]},
+    {"id": "T3", "paths": [["ITKO", "RENDR", "WELSH", "KENED", "BLA", "TRN", "REAPR"]]},
+    {"id": "T3N", "paths": [["ITKO", "ONDER", "JOOPY", "DINER", "GAVIN", "OCEEN", "ANYMS", "GRASS", "ILAR"]]},
+    {"id": "T4", "paths": [["GVK", "BLANK", "PIPER", "ITKO"]]},
+    {"id": "T4N", "paths": [["PIPER", "TUDEP", "GERLD", "ENDER", "BUCFA", "EXMOR", "EMJAY", "TRELN"]]},
+    {"id": "T11", "paths": [["BLANK", "RENDR", "JOOPY", "ALLRY", "PER", "TALIS", "DUNKS", "IZO"]]},
+    {"id": "T12", "paths": [["BLANK", "PROBE", "DINER", "CAMEL", "TRE", "IZO"]]},
+    {"id": "T13", "paths": [["GVK", "EZYDB", "WELSH", "VOX", "CYRIL", "IZO"]]},
+    {"id": "T14", "paths": [["OCEEN", "CAWZE", "DEL", "DOGGO", "IZO"]]},
+    {"id": "T17", "paths": [["DINER", "VOX", "SILVA", "DOGGO", "CHAIN"]]},
+    {"id": "T18", "paths": [["GVK", "SPACE", "EZYDB", "TUDEP"]]},
+    {"id": "T19", "paths": [["ORG", "OCEEN", "JAMSI", "LAZER", "DIR"]]},
+    {"id": "T20", "paths": [["GVK", "ENDER", "KENED", "SETHR", "CLR", "JUSTY", "DET", "CHAIN"]]},
+    {"id": "T21", "paths": [["SEEKS", "EMJAY", "ODOKU", "ILAR", "CHAIN"]]},
+    {"id": "T30", "paths": [["ISAU", "SEEKS", "BEANS", "MLR", "KENED", "INDEX", "RES"]]},
+    {"id": "T32", "paths": [["EXMOR", "MOGTA", "LAVNO", "ATPEV", "CLR", "DEL"]]},
+    {"id": "T33", "paths": [["QUEEN", "IRFD", "PEPUL", "EMJAY"]]},
+    {"id": "T35", "paths": [["GVK", "SUNST", "BUCFA", "KUNAV", "IRFD", "JAMSI", "ILAR"]]}
+  ]
+}

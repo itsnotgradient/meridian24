@@ -1,0 +1,3183 @@
+{
+  "families": {
+    "airbus": {
+      "label": "Airbus",
+      "design": "airline",
+      "efb": "airline",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "BATTERY — AUTO",
+            "EXT POWER — AVAILABLE",
+            "FUEL QUANTITY — CHECKED",
+            "FLIGHT PLAN — LOADED",
+            "DOORS — CLOSED",
+            "BEACON — ON",
+            "CABIN — READY"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — SET",
+            "TRIM — SET",
+            "ALTIMETERS — SET",
+            "FLIGHT CONTROLS — CHECKED",
+            "PACKS — AS REQUIRED",
+            "CABIN CREW — READY",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "AUTOPILOT — ON",
+            "THRUST — CLB",
+            "SEAT BELTS — AS REQUIRED",
+            "LANDING LIGHTS — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETERS — SET",
+            "APPROACH — BRIEFED",
+            "LANDING DATA — SET",
+            "SEAT BELTS — ON",
+            "ANTI-ICE — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "FLAPS — FULL",
+            "SPOILERS — ARMED",
+            "LANDING CLEARANCE — RECEIVED",
+            "SPEED — VAPP"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "ENGINES — OFF",
+            "APU — OFF",
+            "BEACON — OFF",
+            "FUEL PUMPS — OFF",
+            "FLIGHT PLAN — CLOSED"
+          ]
+        }
+      ]
+    },
+    "boeing": {
+      "label": "Boeing",
+      "design": "airline",
+      "efb": "airline",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "FUEL PUMPS — ON",
+            "ELECTRICAL — CHECKED",
+            "IRS — ALIGNED",
+            "FLIGHT PLAN — LOADED",
+            "DOORS — CLOSED",
+            "BEACON — ON",
+            "CABIN — READY"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — SET",
+            "STAB TRIM — SET",
+            "ALTIMETERS — SET",
+            "FLIGHT CONTROLS — CHECKED",
+            "PACKS — AUTO",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "AUTOPILOT — ON",
+            "THRUST — CLB",
+            "SEAT BELTS — AS REQUIRED",
+            "LANDING LIGHTS — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETERS — SET",
+            "APPROACH — BRIEFED",
+            "LANDING DATA — SET",
+            "SEAT BELTS — ON",
+            "ANTI-ICE — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "FLAPS — LAND",
+            "SPEED BRAKE — ARMED",
+            "LANDING CLEARANCE — RECEIVED",
+            "SPEED — VREF"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "ENGINES — OFF",
+            "APU — OFF",
+            "BEACON — OFF",
+            "FUEL PUMPS — OFF",
+            "FLIGHT PLAN — CLOSED"
+          ]
+        }
+      ]
+    },
+    "classic": {
+      "label": "Classic jet",
+      "design": "airline",
+      "efb": "airline",
+      "note": "Three-crew aeroplane: the flight engineer reads the fuel and systems panel.",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "BATTERY — ON",
+            "EXT POWER — ON",
+            "FLIGHT ENGINEER — PRESENT",
+            "FUEL PANEL — SET",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — SET",
+            "TRIM — SET",
+            "ALTIMETERS — SET",
+            "FLIGHT CONTROLS — CHECKED",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "AUTOPILOT — ON",
+            "CLIMB POWER — SET",
+            "SEAT BELTS — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETERS — SET",
+            "APPROACH — BRIEFED",
+            "LANDING DATA — SET",
+            "SEAT BELTS — ON"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "FLAPS — LAND",
+            "SPOILERS — ARMED",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "ENGINES — OFF",
+            "BEACON — OFF",
+            "FLIGHT PLAN — CLOSED"
+          ]
+        }
+      ]
+    },
+    "turboprop": {
+      "label": "Turboprop airliner",
+      "design": "airline",
+      "efb": "airline",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "BATTERY — ON",
+            "FUEL — CHECKED",
+            "PROP BRAKE — SET",
+            "DOORS — CLOSED",
+            "BEACON — ON",
+            "CABIN — READY"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — SET",
+            "TRIM — SET",
+            "ALTIMETERS — SET",
+            "CONDITION LEVERS — FLIGHT",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "CLIMB POWER — SET",
+            "AUTOPILOT — ON",
+            "SEAT BELTS — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETERS — SET",
+            "APPROACH — BRIEFED",
+            "LANDING DATA — SET",
+            "ANTI-ICE — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "FLAPS — LAND",
+            "POWER — SET",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "PROP BRAKE — SET",
+            "ENGINES — OFF",
+            "BEACON — OFF"
+          ]
+        }
+      ]
+    },
+    "regional": {
+      "label": "Regional jet",
+      "design": "airline",
+      "efb": "airline",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "BATTERY — ON",
+            "FUEL — CHECKED",
+            "FLIGHT PLAN — LOADED",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — SET",
+            "TRIM — SET",
+            "ALTIMETERS — SET",
+            "FLIGHT CONTROLS — CHECKED",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "CLIMB POWER — SET",
+            "AUTOPILOT — ON",
+            "SEAT BELTS — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETERS — SET",
+            "APPROACH — BRIEFED",
+            "LANDING DATA — SET",
+            "ANTI-ICE — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "FLAPS — FULL",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "ENGINES — OFF",
+            "BEACON — OFF",
+            "FLIGHT PLAN — CLOSED"
+          ]
+        }
+      ]
+    },
+    "business": {
+      "label": "Business aircraft",
+      "design": "airline",
+      "efb": "ga",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "BATTERY — ON",
+            "AVIONICS — ON",
+            "FUEL — CHECKED",
+            "FLIGHT PLAN — LOADED",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — SET",
+            "TRIM — SET",
+            "ALTIMETERS — SET",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "AUTOPILOT — ON",
+            "CLIMB POWER — SET"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETERS — SET",
+            "APPROACH — BRIEFED",
+            "LANDING DATA — SET",
+            "SEAT BELTS — ON"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "FLAPS — FULL",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "ENGINES — OFF",
+            "AVIONICS — OFF",
+            "BEACON — OFF"
+          ]
+        }
+      ]
+    },
+    "ga": {
+      "label": "Light aircraft",
+      "design": "ga",
+      "efb": "ga",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "FUEL SELECTOR — BOTH",
+            "MIXTURE — RICH",
+            "AVIONICS — OFF",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — SET",
+            "TRIM — SET",
+            "FLIGHT CONTROLS — FREE",
+            "RUN-UP — COMPLETE",
+            "MAGS — BOTH",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "FLAPS — UP",
+            "CLIMB POWER — SET",
+            "ALTIMETER — SET",
+            "SEAT BELTS — ON"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETER — SET",
+            "APPROACH — BRIEFED",
+            "FUEL SELECTOR — BOTH",
+            "CARB HEAT — ON"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "FLAPS — FULL",
+            "AIRSPEED — 65 KIAS",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "MIXTURE — IDLE CUTOFF",
+            "MAGS — OFF",
+            "MASTER — OFF",
+            "CONTROL LOCK — INSTALLED"
+          ]
+        }
+      ]
+    },
+    "twin-piston": {
+      "label": "Twin piston",
+      "design": "ga",
+      "efb": "ga",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "FUEL SELECTORS — ON",
+            "MIXTURES — RICH",
+            "CROSSFEED — OFF",
+            "AVIONICS — OFF",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — 10",
+            "TRIM — SET",
+            "RUN-UP — COMPLETE",
+            "MAGS — BOTH",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "CLIMB POWER — 25 IN",
+            "SEAT BELTS — ON"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETER — SET",
+            "APPROACH — BRIEFED",
+            "FUEL SELECTORS — ON"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "FLAPS — 30",
+            "BLUE LINE — 88 KIAS",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "MIXTURES — CUTOFF",
+            "MAGS — OFF",
+            "MASTER — OFF"
+          ]
+        }
+      ]
+    },
+    "turboprop-single": {
+      "label": "Single turboprop",
+      "design": "ga",
+      "efb": "ga",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "FUEL SELECTOR — BOTH",
+            "CONDITION LEVER — LOW IDLE",
+            "AVIONICS — ON",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — 10",
+            "TRIM — SET",
+            "TORQUE — SET",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "FLAPS — UP",
+            "CLIMB POWER — SET",
+            "SEAT BELTS — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETER — SET",
+            "APPROACH — BRIEFED",
+            "LANDING DATA — SET"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "FLAPS — FULL",
+            "TORQUE — SET",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "CONDITION LEVER — CUTOFF",
+            "BATTERY — OFF",
+            "CONTROL LOCK — INSTALLED"
+          ]
+        }
+      ]
+    },
+    "seaplane": {
+      "label": "Floatplane",
+      "design": "ga",
+      "efb": "ga",
+      "note": "Water, not runway: the water rudder is the steering and the landing area is a wind check.",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "WATER RUDDER — DOWN",
+            "BILGES — CHECKED",
+            "FUEL SELECTOR — BOTH",
+            "MIXTURE — RICH",
+            "MOORING LINES — CLEAR",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "AREA AHEAD — CLEAR",
+            "FLAPS — SET",
+            "TRIM — SET",
+            "WATER RUDDER — UP",
+            "TAKEOFF RUN — COMMITTED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "FLAPS — UP",
+            "CLIMB POWER — SET",
+            "WATER RUDDER — UP",
+            "GEAR — UP (AMPHIBIAN)"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "WIND AND WATER — CHECKED",
+            "LANDING AREA — CLEAR",
+            "FLAPS — SET",
+            "GEAR — UP (WATER)"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "WATER RUDDER — DOWN AFTER TOUCHDOWN",
+            "FLAPS — FULL",
+            "TOUCHDOWN — LEVEL"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "MOORING LINES — SECURED",
+            "MIXTURE — CUTOFF",
+            "MAGS — OFF",
+            "MASTER — OFF"
+          ]
+        }
+      ]
+    },
+    "fastjet": {
+      "label": "Fast jet",
+      "design": "military",
+      "efb": "airline",
+      "note": "SIM CHECKLIST — MODELLED ON NATOPS-STYLE FLOWS, NOT AN APPROVED PUBLICATION",
+      "emergency": [
+        "ENGINE FIRE — THROTTLE OFF · FIRE HANDLE PULL · EJECT IF UNCONTROLLED",
+        "HYDRAULIC FAILURE — CONTROL CHECK · FLAPS AS REQUIRED · LAND ASAP",
+        "EJECTION — EJECT · EJECT · EJECT"
+      ],
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "CANOPY — CLOSED & LOCKED",
+            "EJECTION SEAT — ARMED",
+            "BATTERY — ON",
+            "JFS / APU — START",
+            "INS — ALIGNED",
+            "OXYGEN — ON",
+            "FUEL — CHECKED",
+            "STORES — AS BRIEFED"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Run-up",
+          "short": "Run-up",
+          "items": [
+            "FLIGHT CONTROLS — CHECKED",
+            "TRIM — SET",
+            "FLAPS — SET",
+            "RADAR ALTIMETER — SET",
+            "BRAKES / ANTI-SKID — CHECKED",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "CLIMB POWER — SET",
+            "RADAR — ON",
+            "MASTER ARM — AS BRIEFED",
+            "COUNTERMEASURES — ARMED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Recovery",
+          "short": "Recovery",
+          "items": [
+            "ALTIMETER — SET",
+            "APPROACH — BRIEFED",
+            "GEAR — DOWN",
+            "FLAPS — SET",
+            "HOOK — AS REQUIRED",
+            "FUEL — CHECKED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN & LOCKED",
+            "FLAPS — FULL",
+            "SPEED BRAKE — AS REQUIRED",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "MASTER ARM — SAFE",
+            "CANOPY — OPEN",
+            "EJECTION SEAT — SAFE",
+            "ENGINES — OFF",
+            "BATTERY — OFF",
+            "CHOCKS — IN"
+          ]
+        }
+      ]
+    },
+    "bomber": {
+      "label": "Bomber",
+      "design": "military",
+      "efb": "airline",
+      "note": "SIM CHECKLIST — MODELLED ON PUBLISHED FLOWS, NOT AN APPROVED PUBLICATION",
+      "emergency": [
+        "ENGINE FIRE — THROTTLE OFF · FIRE HANDLE PULL · LAND AS SOON AS POSSIBLE",
+        "CABIN PRESSURE — OXYGEN ON · DESCEND · LAND ASAP",
+        "EJECTION — EJECT · EJECT · EJECT"
+      ],
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "CREW — ON BOARD",
+            "EJECTION SEATS — ARMED",
+            "BATTERY — ON",
+            "INS — ALIGNED",
+            "FUEL — CHECKED",
+            "WEAPONS — SAFE",
+            "DOORS — CLOSED"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLIGHT CONTROLS — CHECKED",
+            "TRIM — SET",
+            "FLIGHT PLAN — LOADED",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "CLIMB POWER — SET",
+            "WEAPONS — SAFE",
+            "REFUELLING — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Recovery",
+          "short": "Recovery",
+          "items": [
+            "ALTIMETER — SET",
+            "APPROACH — BRIEFED",
+            "GEAR — DOWN",
+            "FLAPS — SET"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN & LOCKED",
+            "DRAG CHUTE — ARMED",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "WEAPONS — SAFE",
+            "ENGINES — OFF",
+            "BATTERY — OFF",
+            "CHOCKS — IN"
+          ]
+        }
+      ]
+    },
+    "transport": {
+      "label": "Military transport",
+      "design": "military",
+      "efb": "airline",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "APU — START",
+            "FUEL — CHECKED",
+            "LOAD — SECURED",
+            "RAMP / DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — SET",
+            "TRIM — SET",
+            "ALTIMETERS — SET",
+            "TAKEOFF DATA — CHECKED",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "CLIMB POWER — SET",
+            "SEAT BELTS — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETERS — SET",
+            "APPROACH — BRIEFED",
+            "LANDING DATA — SET"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "FLAPS — FULL",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "RAMP — AS REQUIRED",
+            "ENGINES — OFF",
+            "BEACON — OFF"
+          ]
+        }
+      ]
+    },
+    "tanker": {
+      "label": "Aerial tanker",
+      "design": "military",
+      "efb": "tanker",
+      "note": "The offload is planned before the engines start and settled before the receivers go home.",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "APU — START",
+            "FUEL — CHECKED",
+            "OFFLOAD PLAN — LOADED",
+            "BOOM / HOSE — CHECKED",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — SET",
+            "TRIM — SET",
+            "ALTIMETERS — SET",
+            "OFFLOAD PLAN — CONFIRMED",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "CLIMB POWER — SET",
+            "TANKER TRACK — SET",
+            "RECEIVERS — CHECKED IN"
+          ]
+        },
+        {
+          "id": "ar",
+          "label": "AR check",
+          "short": "AR check",
+          "items": [
+            "AR BRIEF — COMPLETE",
+            "BOOM / HOSE — EXTENDED",
+            "FUEL PANEL — SET",
+            "LIGHTING — AS REQUIRED",
+            "RECEIVER — CLEARED PRE-CONTACT",
+            "TRANSFER — STARTED"
+          ]
+        },
+        {
+          "id": "postar",
+          "label": "After AR",
+          "short": "After AR",
+          "items": [
+            "TRANSFER — COMPLETE",
+            "BOOM / HOSE — RETRACTED",
+            "FUEL STATE — CHECKED",
+            "RECEIVER — CLEARED OFF",
+            "OFFLOAD — LOGGED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Recovery",
+          "short": "Recovery",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETERS — SET",
+            "LANDING DATA — SET",
+            "GEAR — DOWN",
+            "FLAPS — FULL",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "BOOM / HOSE — SECURED",
+            "ENGINES — OFF",
+            "BEACON — OFF",
+            "OFFLOAD — FILED"
+          ]
+        }
+      ]
+    },
+    "heli": {
+      "label": "Helicopter",
+      "design": "rotor",
+      "efb": "rotor",
+      "note": "No gear lever, no flaps, no seat-belt sign: a helicopter is steered on the ground with the pedals.",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "ROTOR AREA — CLEAR",
+            "HARNESS — FASTENED",
+            "FUEL — CHECKED",
+            "BATTERY — ON",
+            "HYDRAULICS — CHECKED",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "CONTROLS — FREE",
+            "NR — 100%",
+            "TORQUE — CHECKED",
+            "HIGE / HOGE — CONFIRMED",
+            "AFCS — ON",
+            "LANDING AREA — CLEAR"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "CLIMB POWER — SET",
+            "TORQUE — WITHIN LIMITS",
+            "NR — 100%",
+            "AFCS — AS REQUIRED",
+            "HARNESS — FASTENED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "LANDING AREA — CLEAR",
+            "WIND — CHECKED",
+            "TORQUE MARGIN — CONFIRMED",
+            "APPROACH — BRIEFED",
+            "GO-AROUND — BRIEFED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "LANDING SPOT — CLEAR",
+            "NR — 100%",
+            "TOUCHDOWN — SOFT",
+            "ROTOR — CLEAR OF OBSTACLES"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "ENGINES — OFF",
+            "ROTOR BRAKE — BELOW 40% NR",
+            "BATTERY — OFF",
+            "BLADE TIE-DOWNS — FITTED"
+          ]
+        }
+      ]
+    },
+    "heli-mil": {
+      "label": "Military helicopter",
+      "design": "military",
+      "efb": "rotor",
+      "note": "No gear or flaps; the load, the guns and the rotor are what the checks are about.",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "ROTOR AREA — CLEAR",
+            "HARNESS — FASTENED",
+            "BATTERY — ON",
+            "ECL — FLY",
+            "FUEL — CHECKED",
+            "DOORS — CLOSED",
+            "ARMAMENT — SAFE"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "CONTROLS — FREE",
+            "NR — 100%",
+            "TORQUE — CHECKED",
+            "STABILATOR — AUTO",
+            "LANDING ZONE — CLEAR"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "CLIMB POWER — SET",
+            "NR — 100%",
+            "AFCS — AS REQUIRED",
+            "ARMAMENT — AS BRIEFED",
+            "MISSION EQUIPMENT — ON"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "LANDING ZONE — CLEAR",
+            "WIND — CHECKED",
+            "TORQUE MARGIN — CONFIRMED",
+            "GO-AROUND — BRIEFED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "LANDING ZONE — CLEAR",
+            "TOUCHDOWN — SOFT",
+            "ROTOR — CLEAR OF OBSTACLES"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "ARMAMENT — SAFE",
+            "ENGINES — OFF",
+            "ROTOR BRAKE — AS REQUIRED",
+            "BATTERY — OFF",
+            "BLADE TIE-DOWNS — FITTED"
+          ]
+        }
+      ]
+    },
+    "historic": {
+      "label": "Historic",
+      "design": "airline",
+      "efb": "airline",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "CHOCKS — IN",
+            "FUEL — CHECKED",
+            "MAGS — OFF",
+            "PRIMER — CHECKED",
+            "CANOPY — OPEN",
+            "CREW — STRAPPED IN"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "TRIM — SET",
+            "MAGS — BOTH",
+            "MIXTURE — RICH",
+            "CARB HEAT — COLD",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "CLIMB POWER — SET",
+            "CANOPY — CLOSED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ALTIMETER — SET",
+            "APPROACH — BRIEFED",
+            "MIXTURE — RICH",
+            "LANDING AREA — CLEAR"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "FLAPS — FULL",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "MIXTURE — CUTOFF",
+            "MAGS — OFF",
+            "MASTER — OFF",
+            "CHOCKS — IN"
+          ]
+        }
+      ]
+    },
+    "cargo-heavy": {
+      "label": "Outsize freighter",
+      "design": "airline",
+      "efb": "airline",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "APU — START",
+            "FUEL — CHECKED",
+            "CARGO — SECURED",
+            "CARGO DOOR — CLOSED & LOCKED",
+            "LOAD SHEET — SIGNED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLAPS — SET",
+            "TRIM — SET",
+            "WEIGHT & BALANCE — CHECKED",
+            "ALTIMETERS — SET",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "FLAPS — UP",
+            "CLIMB POWER — SET",
+            "CARGO TEMP — CHECKED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETERS — SET",
+            "LANDING DATA — SET",
+            "APPROACH — BRIEFED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "FLAPS — FULL",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "CARGO DOOR — AS REQUIRED",
+            "ENGINES — OFF",
+            "BEACON — OFF"
+          ]
+        }
+      ]
+    },
+    "concorde": {
+      "label": "Concorde",
+      "design": "airline",
+      "efb": "airline",
+      "note": "Delta wing, no flaps: the wing makes its own lift and the reheat does the rest.",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "FUEL — CHECKED (CG)",
+            "FLIGHT ENGINEER — PRESENT",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "REHEAT — ARMED",
+            "TRIM — SET",
+            "ALTIMETERS — SET",
+            "NO FLAPS — CONFIRMED",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "GEAR — UP",
+            "REHEAT — OFF",
+            "CLIMB POWER — SET",
+            "AUTOPILOT — ON",
+            "SEAT BELTS — AS REQUIRED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "ALTIMETERS — SET",
+            "APPROACH — BRIEFED",
+            "LANDING DATA — SET",
+            "FUEL — CHECKED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "GEAR — DOWN",
+            "NO FLAPS — CONFIRMED",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "ENGINES — OFF",
+            "BEACON — OFF",
+            "FLIGHT PLAN — CLOSED"
+          ]
+        }
+      ]
+    },
+    "airship": {
+      "label": "Airship",
+      "design": "airship",
+      "efb": "airline",
+      "note": "No runway, no gear, no flaps: buoyancy is the configuration and the ground crew is the brake.",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "MOORING — SECURED",
+            "BALLONET PRESSURE — CHECKED",
+            "HELIUM VALVE — CLOSED",
+            "FUEL — CHECKED",
+            "GROUND CREW — BRIEFED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "WEIGHT OFF — CONFIRMED",
+            "GROUND CREW — CLEAR",
+            "TRIM — SET",
+            "PROPULSION — CHECKED",
+            "DEPARTURE — CLEARED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "CLIMB — ESTABLISHED",
+            "PRESSURE — CHECKED",
+            "TRIM — SET",
+            "MOORING — RELEASED"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "WIND — CHECKED",
+            "GROUND CREW — READY",
+            "MOORING — READY",
+            "APPROACH — BRIEFED"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "WEIGHT ON — CONFIRMED",
+            "MOORING — ATTACHED",
+            "PROPULSION — IDLE"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "MOORING — SECURED",
+            "ENVELOPE VALVE — AS REQUIRED",
+            "PROPULSION — OFF",
+            "BATTERY — OFF"
+          ]
+        }
+      ]
+    },
+    "generic": {
+      "label": "Unidentified type",
+      "design": "ga",
+      "efb": "ga",
+      "note": "The feed has not named the airframe, so this is the short generic card.",
+      "phases": [
+        {
+          "id": "start",
+          "label": "Before start",
+          "short": "Start",
+          "items": [
+            "PARKING BRAKE — SET",
+            "FUEL — CHECKED",
+            "DOORS — CLOSED",
+            "BEACON — ON"
+          ]
+        },
+        {
+          "id": "takeoff",
+          "label": "Before takeoff",
+          "short": "Takeoff",
+          "items": [
+            "FLIGHT CONTROLS — CHECKED",
+            "TRIM — SET",
+            "ALTIMETER — SET",
+            "TAKEOFF CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "after",
+          "label": "After takeoff",
+          "short": "After TO",
+          "items": [
+            "CLIMB POWER — SET",
+            "SEAT BELTS — ON"
+          ]
+        },
+        {
+          "id": "approach",
+          "label": "Approach",
+          "short": "Approach",
+          "items": [
+            "ATIS — CURRENT",
+            "APPROACH — BRIEFED",
+            "LANDING AREA — CLEAR"
+          ]
+        },
+        {
+          "id": "landing",
+          "label": "Landing",
+          "short": "Landing",
+          "items": [
+            "LANDING CONFIGURATION — SET",
+            "LANDING CLEARANCE — RECEIVED"
+          ]
+        },
+        {
+          "id": "shutdown",
+          "label": "Shutdown",
+          "short": "Shutdown",
+          "items": [
+            "PARKING BRAKE — SET",
+            "ENGINE — OFF",
+            "BEACON — OFF"
+          ]
+        }
+      ]
+    }
+  },
+  "types": {
+    "a220": {
+      "label": "Airbus A220",
+      "family": "airbus",
+      "phases": {
+        "takeoff": [
+          "FLAPS — CONF 1",
+          "TRIM — SET",
+          "ALTIMETERS — SET",
+          "FLIGHT CONTROLS — CHECKED",
+          "PACKS — AS REQUIRED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "a320": {
+      "label": "Airbus A320",
+      "family": "airbus",
+      "phases": {
+        "start": [
+          "CIRCUIT BREAKERS — IN",
+          "PARKING BRAKE — SET",
+          "ADIRS — OFF",
+          "PACK FLOW NORM — X BLEED AUTO",
+          "WIPERS & EXT LT — OFF",
+          "ANTI-SKID & NWS — ON",
+          "GEAR LEVER — DOWN",
+          "THRUST & REVERSERS — IDLE",
+          "MASTERS OFF — MODE NORM",
+          "BAT 1 + BAT 2 — ON",
+          "EXT PWR — AVAIL",
+          "CREW OXYGEN — ON",
+          "FMGS — INIT",
+          "ECAM & BRK PRESS — CHECKED",
+          "BEACON & SIGNS — ON",
+          "APU MASTER — ON",
+          "APU START — PRESS, WAIT AVAIL",
+          "APU BLEED — ON",
+          "ADIRS 1·2·3 — NAV",
+          "STROBE AUTO — NAV & LOGO 1",
+          "FLT DIRECTORS & BARO — SET",
+          "EXT PWR — OFF",
+          "FUEL PUMPS — ON",
+          "ENG MODE — IGN/START",
+          "ENG MASTER 2 — ON, PARAMS GREEN",
+          "ENG MASTER 1 — ON, STABLE",
+          "APU BLEED OFF — MODE NORM",
+          "APU MASTER — OFF"
+        ],
+        "takeoff": [
+          "FLAPS — CONF 1+F",
+          "TRIM — SET",
+          "ALTIMETERS — SET",
+          "FLIGHT CONTROLS — CHECKED",
+          "PACKS — AS REQUIRED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ],
+        "after": [
+          "GEAR — UP",
+          "FLAPS — UP",
+          "PACKS — ON",
+          "AUTOPILOT — ON",
+          "THRUST — CLB",
+          "SEAT BELTS — AS REQUIRED"
+        ]
+      }
+    },
+    "a330": { "label": "Airbus A330", "family": "airbus" },
+    "a340": {
+      "label": "Airbus A340",
+      "family": "airbus",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "BATTERY — AUTO",
+          "FOUR ENGINES — STABLE",
+          "FUEL QUANTITY — CHECKED",
+          "FLIGHT PLAN — LOADED",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "a350": {
+      "label": "Airbus A350",
+      "family": "airbus",
+      "note": "Airspace boundaries are drawn on the ND by the flight deck itself.",
+      "phases": {
+        "approach": [
+          "ATIS — CURRENT",
+          "ALTIMETERS — SET",
+          "APPROACH — BRIEFED",
+          "LANDING DATA — SET (AUTOLAND)",
+          "SEAT BELTS — ON",
+          "ANTI-ICE — AS REQUIRED"
+        ]
+      }
+    },
+    "a380": {
+      "label": "Airbus A380",
+      "family": "airbus",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "BATTERY — AUTO",
+          "EXT POWER — AVAILABLE",
+          "CABIN — SECURED",
+          "FLIGHT PLAN — LOADED",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "b707": {
+      "label": "Boeing 707",
+      "family": "classic",
+      "phases": {
+        "takeoff": [
+          "FLAPS — SET",
+          "TRIM — SET",
+          "ALTIMETERS — SET",
+          "FLIGHT CONTROLS — CHECKED",
+          "WATER INJECTION — AS REQUIRED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "b727": {
+      "label": "Boeing 727",
+      "family": "classic",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "FLIGHT ENGINEER — PRESENT",
+          "FUEL PANEL — SET",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "b737": {
+      "label": "Boeing 737",
+      "family": "boeing",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "FUEL PUMPS — ON",
+          "IRS — ALIGNED",
+          "FLIGHT PLAN — LOADED",
+          "DOORS — CLOSED",
+          "BEACON — ON",
+          "CABIN — READY"
+        ]
+      }
+    },
+    "b747": {
+      "label": "Boeing 747",
+      "family": "boeing",
+      "phases": {
+        "takeoff": [
+          "FLAPS — SET (20)",
+          "STAB TRIM — SET",
+          "ALTIMETERS — SET",
+          "FLIGHT CONTROLS — CHECKED",
+          "PACKS — AUTO",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "b757": { "label": "Boeing 757", "family": "boeing" },
+    "b767": { "label": "Boeing 767", "family": "boeing" },
+    "b777": {
+      "label": "Boeing 777",
+      "family": "boeing",
+      "phases": {
+        "landing": [
+          "GEAR — DOWN",
+          "FLAPS — 30",
+          "SPEED BRAKE — ARMED",
+          "LANDING CLEARANCE — RECEIVED",
+          "SPEED — VREF"
+        ]
+      }
+    },
+    "b787": {
+      "label": "Boeing 787",
+      "family": "boeing",
+      "note": "More electric: there is no engine bleed to set, the packs run from electric power.",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "ELECTRICAL — CHECKED",
+          "IRS — ALIGNED",
+          "FLIGHT PLAN — LOADED",
+          "DOORS — CLOSED",
+          "BEACON — ON",
+          "CABIN — READY"
+        ],
+        "takeoff": [
+          "FLAPS — SET",
+          "STAB TRIM — SET",
+          "ALTIMETERS — SET",
+          "FLIGHT CONTROLS — CHECKED",
+          "NO BLEED — CONFIRMED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "b737f": {
+      "label": "Boeing 737 freighter",
+      "family": "boeing",
+      "aliases": ["737F", "737-800BCF", "Boeing 737-800BCF", "Boeing 737F", "B737 Freighter", "737 Freighter"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "FUEL PUMPS — ON",
+          "IRS — ALIGNED",
+          "CARGO — SECURED",
+          "MAIN DECK DOOR — LOCKED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "b747f": {
+      "label": "Boeing 747 freighter",
+      "family": "boeing",
+      "aliases": ["747F", "747-400F", "747-8F", "Boeing 747-400F", "Boeing 747-8F", "Boeing 747F", "B747 Freighter", "747 Freighter"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "FUEL PUMPS — ON",
+          "IRS — ALIGNED",
+          "CARGO — SECURED",
+          "NOSE DOOR — LOCKED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "b757f": {
+      "label": "Boeing 757 freighter",
+      "family": "boeing",
+      "aliases": ["757F", "757-200F", "Boeing 757-200F", "Boeing 757F", "B757 Freighter", "757 Freighter"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "FUEL PUMPS — ON",
+          "IRS — ALIGNED",
+          "CARGO — SECURED",
+          "MAIN DECK DOOR — LOCKED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "b767f": {
+      "label": "Boeing 767 freighter",
+      "family": "boeing",
+      "aliases": ["767F", "767-300F", "Boeing 767-300F", "Boeing 767F", "B767 Freighter", "767 Freighter"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "FUEL PUMPS — ON",
+          "IRS — ALIGNED",
+          "CARGO — SECURED",
+          "MAIN DECK DOOR — LOCKED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "b777f": {
+      "label": "Boeing 777 freighter",
+      "family": "boeing",
+      "aliases": ["777F", "777-200LRF", "Boeing 777F", "Boeing 777-200LRF", "B777 Freighter", "777 Freighter"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "FUEL PUMPS — ON",
+          "IRS — ALIGNED",
+          "CARGO — SECURED",
+          "MAIN DECK DOOR — LOCKED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "a330f": {
+      "label": "Airbus A330 freighter",
+      "family": "airbus",
+      "aliases": ["A330F", "A330-200F", "Airbus A330F", "Airbus A330-200F", "Airbus A330-300F", "A330 Freighter", "A330-300F"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "BATTERY — AUTO",
+          "CARGO — SECURED",
+          "MAIN DECK DOOR — LOCKED",
+          "FLIGHT PLAN — LOADED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "atr72": {
+      "label": "ATR 72",
+      "family": "turboprop",
+      "phases": {
+        "shutdown": [
+          "PARKING BRAKE — SET",
+          "PROP BRAKE — SET (HOTEL MODE)",
+          "ENGINES — OFF",
+          "BEACON — OFF"
+        ]
+      }
+    },
+    "atr72f": {
+      "label": "ATR 72 freighter",
+      "family": "turboprop",
+      "aliases": ["ATR72F", "ATR 72F", "ATR-72F", "ATR 72 Freighter", "ATR 72-600F"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "BATTERY — ON",
+          "CARGO — SECURED",
+          "CARGO DOOR — LOCKED",
+          "PROP BRAKE — SET",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "q400": {
+      "label": "Bombardier Q400",
+      "family": "turboprop",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "BATTERY — ON",
+          "FUEL — CHECKED",
+          "PROP BRAKES — OFF",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ],
+        "shutdown": [
+          "PARKING BRAKE — SET",
+          "ENGINES — OFF",
+          "PROP BRAKES — OFF",
+          "BEACON — OFF"
+        ]
+      }
+    },
+    "dhc6": {
+      "label": "DHC-6 Twin Otter",
+      "family": "turboprop",
+      "phases": {
+        "after": [
+          "FLAPS — UP",
+          "CLIMB POWER — SET",
+          "AUTOPILOT — ON",
+          "SEAT BELTS — AS REQUIRED"
+        ],
+        "landing": [
+          "FLAPS — FULL",
+          "POWER — SET",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "dhc6-float": {
+      "label": "DHC-6 Twin Otter floatplane",
+      "family": "seaplane",
+      "aliases": ["Twin Otter Float", "DHC-6 Float", "Twin Otter Amphibian", "DHC6 Float"],
+      "phases": {
+        "takeoff": [
+          "AREA AHEAD — CLEAR",
+          "FLAPS — 20",
+          "TRIM — SET",
+          "WATER RUDDER — UP",
+          "TAKEOFF RUN — COMMITTED"
+        ],
+        "landing": [
+          "WATER RUDDER — DOWN AFTER TOUCHDOWN",
+          "FLAPS — FULL",
+          "TOUCHDOWN — LEVEL"
+        ]
+      }
+    },
+    "crj700": { "label": "Bombardier CRJ700", "family": "regional" },
+    "e190": {
+      "label": "Embraer E190",
+      "family": "regional",
+      "note": "Primus Epic draws airspace boundaries on the ND.",
+      "phases": {
+        "landing": [
+          "GEAR — DOWN",
+          "FLAPS — FULL",
+          "LANDING CLEARANCE — RECEIVED",
+          "SPEED — VREF"
+        ]
+      }
+    },
+    "sf50": {
+      "label": "Cirrus Vision SF50",
+      "family": "business",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "BATTERY — ON",
+          "AVIONICS — ON",
+          "CAPS — ARMED",
+          "FUEL — CHECKED",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ],
+        "landing": [
+          "GEAR — DOWN",
+          "FLAPS — LAND",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "learjet": {
+      "label": "Bombardier Learjet 45",
+      "family": "business",
+      "phases": {
+        "takeoff": [
+          "FLAPS — 20",
+          "TRIM — SET",
+          "ALTIMETERS — SET",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "da50": {
+      "label": "Diamond DA50",
+      "family": "business",
+      "aliases": ["Diamond DA50", "DA50", "DA-50", "Diamond DA50 RG"],
+      "phases": {
+        "landing": [
+          "GEAR — DOWN",
+          "FLAPS — LDG",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "kingair": {
+      "label": "King Air 260",
+      "family": "business",
+      "aliases": ["King Air 260", "King Air", "B200", "Kingair 260", "Beechcraft King Air"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "BATTERY — ON",
+          "PROP LEVERS — SET",
+          "FUEL — CHECKED",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ],
+        "takeoff": [
+          "FLAPS — SET",
+          "TRIM — SET",
+          "CONDITION LEVERS — HIGH IDLE",
+          "ALTIMETERS — SET",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "c172": {
+      "label": "Cessna 172 Skyhawk",
+      "family": "ga",
+      "phases": {
+        "approach": [
+          "ATIS — CURRENT",
+          "ALTIMETER — SET",
+          "APPROACH — BRIEFED",
+          "FUEL SELECTOR — BOTH",
+          "CARB HEAT — ON"
+        ],
+        "landing": [
+          "FLAPS — 30",
+          "AIRSPEED — 70 KIAS",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "c182": {
+      "label": "Cessna 182 Skylane",
+      "family": "ga",
+      "phases": {
+        "landing": [
+          "FLAPS — 40",
+          "AIRSPEED — 80 KIAS",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "pa28": {
+      "label": "Piper PA-28 Cherokee",
+      "family": "ga",
+      "phases": {
+        "takeoff": [
+          "FLAPS — SET",
+          "TRIM — SET",
+          "FUEL PUMP — ON",
+          "FLIGHT CONTROLS — FREE",
+          "RUN-UP — COMPLETE",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ],
+        "landing": [
+          "FLAPS — FULL",
+          "AIRSPEED — 70 KIAS",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "cub": {
+      "label": "Piper Cub",
+      "family": "ga",
+      "phases": {
+        "takeoff": [
+          "NO FLAPS — CONFIRMED",
+          "TRIM — SET",
+          "FLIGHT CONTROLS — FREE",
+          "RUN-UP — COMPLETE",
+          "MAGS — BOTH",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ],
+        "after": [
+          "CLIMB POWER — SET",
+          "ALTIMETER — SET",
+          "SEAT BELTS — ON"
+        ],
+        "landing": [
+          "NO FLAPS — CONFIRMED",
+          "AIRSPEED — 55 MPH",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "cub-float": {
+      "label": "Piper Cub floatplane",
+      "family": "seaplane",
+      "aliases": ["Piper Cub Float", "Piper Cub Amphibian", "Cub Float", "J-3 Float"],
+      "phases": {
+        "landing": [
+          "WATER RUDDER — DOWN AFTER TOUCHDOWN",
+          "NO FLAPS — CONFIRMED",
+          "TOUCHDOWN — LEVEL"
+        ]
+      }
+    },
+    "extra300": {
+      "label": "Extra 300S",
+      "family": "ga",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "HARNESS — TIGHT",
+          "CANOPY — CLOSED & LOCKED",
+          "FUEL — CHECKED",
+          "BEACON — ON"
+        ],
+        "takeoff": [
+          "NO FLAPS — CONFIRMED",
+          "TRIM — SET",
+          "FLIGHT CONTROLS — FREE",
+          "RUN-UP — COMPLETE",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ],
+        "landing": [
+          "NO FLAPS — CONFIRMED",
+          "AIRSPEED — 90 KIAS",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "c172-float": {
+      "label": "Cessna 172 Amphibian",
+      "family": "seaplane",
+      "aliases": ["Cessna 172 Amphibian", "172 Amphibian", "C172 Amphibian", "172 Water"],
+      "phases": {
+        "takeoff": [
+          "AREA AHEAD — CLEAR",
+          "FLAPS — 10",
+          "TRIM — SET",
+          "WATER RUDDER — UP",
+          "TAKEOFF RUN — COMMITTED"
+        ],
+        "landing": [
+          "WATER RUDDER — DOWN AFTER TOUCHDOWN",
+          "FLAPS — 30",
+          "TOUCHDOWN — LEVEL"
+        ]
+      }
+    },
+    "c182-float": {
+      "label": "Cessna 182 Amphibian",
+      "family": "seaplane",
+      "aliases": ["Cessna 182 Amphibian", "182 Amphibian", "C182 Amphibian", "182 Water"],
+      "phases": {
+        "takeoff": [
+          "AREA AHEAD — CLEAR",
+          "FLAPS — 10",
+          "TRIM — SET",
+          "WATER RUDDER — UP",
+          "TAKEOFF RUN — COMMITTED"
+        ],
+        "landing": [
+          "WATER RUDDER — DOWN AFTER TOUCHDOWN",
+          "FLAPS — 30",
+          "TOUCHDOWN — LEVEL"
+        ]
+      }
+    },
+    "c402": {
+      "label": "Cessna 402",
+      "family": "twin-piston"
+    },
+    "caravan": {
+      "label": "Cessna Caravan",
+      "family": "turboprop-single"
+    },
+    "caravan-cargo": {
+      "label": "Cessna Caravan cargo",
+      "family": "turboprop-single",
+      "aliases": ["Caravan Cargo", "208B Cargo", "Cessna Caravan Freighter", "Grand Caravan Cargo"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "CARGO POD DOORS — LATCHED",
+          "CARGO BARRIER — SECURED",
+          "FUEL SELECTOR — BOTH",
+          "CONDITION LEVER — LOW IDLE",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "caravan-float": {
+      "label": "Cessna Caravan floatplane",
+      "family": "seaplane",
+      "aliases": ["Caravan Amphibian", "Caravan Float", "208 Float", "Grand Caravan Float"],
+      "phases": {
+        "takeoff": [
+          "AREA AHEAD — CLEAR",
+          "FLAPS — 20",
+          "TRIM — SET",
+          "WATER RUDDER — UP",
+          "TAKEOFF RUN — COMMITTED"
+        ]
+      }
+    },
+    "c130": {
+      "label": "Lockheed C-130 Hercules",
+      "family": "transport",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "FOUR ENGINES — STABLE",
+          "LOAD — SECURED",
+          "RAMP — CLOSED",
+          "BEACON — ON"
+        ],
+        "landing": [
+          "GEAR — DOWN",
+          "FLAPS — FULL",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "c17": {
+      "label": "Boeing C-17 Globemaster III",
+      "family": "transport",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "FUEL — CHECKED",
+          "CARGO — SECURED",
+          "RAMP — CLOSED",
+          "BEACON — ON"
+        ],
+        "landing": [
+          "GEAR — DOWN",
+          "FLAPS — FULL",
+          "THRUST REVERSERS — ARMED",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "p8": {
+      "label": "Boeing P-8 Poseidon",
+      "family": "transport",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "WEAPONS BAY — CLOSED",
+          "SONOBUOYS — AS BRIEFED",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "e3": {
+      "label": "E-3 Sentry",
+      "family": "transport",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "MISSION SYSTEMS — ON",
+          "CREW — ON BOARD",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "ec18": {
+      "label": "EC-18B ARIA",
+      "family": "transport",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "ARIA SYSTEMS — ON",
+          "CREW — ON BOARD",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "kc130": {
+      "label": "KC-130J",
+      "family": "tanker",
+      "aliases": ["KC-130J", "KC130J", "KC-130", "Hercules Tanker"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "FUEL — CHECKED",
+          "HOSE PODS — CHECKED",
+          "RAMP — CLOSED",
+          "BEACON — ON"
+        ],
+        "ar": [
+          "AR BRIEF — COMPLETE",
+          "HOSE PODS — EXTENDED",
+          "FUEL PANEL — SET",
+          "RECEIVER — CLEARED PRE-CONTACT",
+          "TRANSFER — STARTED"
+        ]
+      }
+    },
+    "kc10": {
+      "label": "KC-10 Extender",
+      "family": "tanker",
+      "aliases": ["KC-10", "KC10", "DC-10 Tanker", "KC-10A"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "BOOM — CHECKED",
+          "HOSE PODS — CHECKED",
+          "CARGO — SECURED",
+          "OFFLOAD PLAN — LOADED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "kc46": {
+      "label": "KC-46A Pegasus",
+      "family": "tanker",
+      "aliases": ["KC-46", "KC46", "KC-46A", "Pegasus Tanker"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "BOOM — FLY-BY-WIRE CHECK",
+          "CENTERLINE HOSE — CHECKED",
+          "WING PODS — CHECKED",
+          "BEACON — ON"
+        ],
+        "ar": [
+          "AR BRIEF — COMPLETE",
+          "BOOM / HOSE — EXTENDED",
+          "FUEL PANEL — SET",
+          "LIGHTING — AS REQUIRED",
+          "RECEIVER — CLEARED PRE-CONTACT",
+          "TRANSFER — STARTED"
+        ]
+      }
+    },
+    "kc135": {
+      "label": "KC-135 Stratotanker",
+      "family": "tanker",
+      "aliases": ["KC-135", "KC135", "KC-1", "Stratotanker"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "BOOM — CHECKED",
+          "FUEL — CHECKED",
+          "OFFLOAD PLAN — LOADED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "kc707": {
+      "label": "KC-707",
+      "family": "tanker",
+      "aliases": ["KC-707", "KC707", "707 Tanker"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "BOOM — CHECKED",
+          "HOSE PODS — CHECKED",
+          "FUEL — CHECKED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "a330mrtt": {
+      "label": "Airbus A330 MRTT",
+      "family": "tanker",
+      "aliases": ["A330 MRTT", "A330MRTT", "A330-200 MRTT", "KC-30", "KC30", "MRTT"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "HOSE PODS — CHECKED",
+          "BOOM — CHECKED",
+          "OFFLOAD PLAN — LOADED",
+          "BEACON — ON"
+        ],
+        "ar": [
+          "AR BRIEF — COMPLETE",
+          "BOOM / HOSE — EXTENDED",
+          "FUEL PANEL — SET",
+          "RECEIVER — CLEARED PRE-CONTACT",
+          "TRANSFER — STARTED"
+        ]
+      }
+    },
+    "f14": {
+      "label": "F-14 Tomcat",
+      "family": "fastjet",
+      "phases": {
+        "start": [
+          "CANOPY — CLOSED & LOCKED",
+          "EJECTION SEATS — ARMED",
+          "WINGS — AUTO",
+          "BATTERY — ON",
+          "INS — ALIGNED",
+          "OXYGEN — ON",
+          "FUEL — CHECKED"
+        ],
+        "landing": [
+          "WINGS — 20°",
+          "GEAR — DOWN & LOCKED",
+          "FLAPS — FULL",
+          "HOOK — DOWN",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "f15": {
+      "label": "F-15E Strike Eagle",
+      "family": "fastjet",
+      "phases": {
+        "approach": [
+          "ALTIMETER — SET",
+          "APPROACH — BRIEFED",
+          "GEAR — DOWN",
+          "FLAPS — SET",
+          "STORES — SAFE",
+          "FUEL — CHECKED"
+        ]
+      }
+    },
+    "f16": {
+      "label": "F-16 Fighting Falcon",
+      "family": "fastjet",
+      "phases": {
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "FLAPS — 2",
+          "RADAR ALTIMETER — SET",
+          "BRAKES — CHECKED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "fa18": {
+      "label": "F/A-18 Super Hornet",
+      "family": "fastjet",
+      "phases": {
+        "landing": [
+          "GEAR — DOWN & LOCKED",
+          "FLAPS — FULL",
+          "HOOK — DOWN",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "f22": {
+      "label": "F-22 Raptor",
+      "family": "fastjet",
+      "phases": {
+        "start": [
+          "CANOPY — CLOSED & LOCKED",
+          "EJECTION SEAT — ARMED",
+          "BATTERY — ON",
+          "APU — START",
+          "INS — ALIGNED",
+          "OXYGEN — ON",
+          "WEAPONS BAY — CLOSED"
+        ]
+      }
+    },
+    "f35": {
+      "label": "F-35B Lightning II",
+      "family": "fastjet",
+      "phases": {
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "NOZZLES — HOVER STOP",
+          "LIFT FAN DOOR — CHECKED",
+          "BRAKES — CHECKED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ],
+        "landing": [
+          "NOZZLES — DOWN",
+          "GEAR — DOWN & LOCKED",
+          "LIFT FAN — AS REQUIRED",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "eurofighter": {
+      "label": "Eurofighter Typhoon",
+      "family": "fastjet",
+      "phases": {
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "FLAPS — SET",
+          "REHEAT — AS REQUIRED",
+          "BRAKES — CHECKED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "tornado": {
+      "label": "Panavia Tornado",
+      "family": "fastjet",
+      "aliases": ["Tornado", "Panavia Tornado", "Tornado GR4", "IDS Tornado"],
+      "phases": {
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "FLAPS — SET",
+          "SWEEP — 25°",
+          "REHEAT — AS REQUIRED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "jas39": {
+      "label": "Saab JAS 39 Gripen",
+      "family": "fastjet",
+      "aliases": ["JAS39", "JAS 39", "Gripen", "JAS-39"],
+      "phases": {
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "FLAPS — SET",
+          "BRAKES — CHECKED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "su27": { "label": "Sukhoi Su-27", "family": "fastjet" },
+    "su57": { "label": "Sukhoi Su-57", "family": "fastjet" },
+    "harrier": {
+      "label": "Hawker Harrier",
+      "family": "fastjet",
+      "phases": {
+        "start": [
+          "CANOPY — CLOSED & LOCKED",
+          "EJECTION SEAT — ARMED",
+          "NOZZLES — 0°",
+          "BATTERY — ON",
+          "INS — ALIGNED",
+          "OXYGEN — ON",
+          "WATER — AS REQUIRED"
+        ],
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "NOZZLES — 60°",
+          "BRAKES — CHECKED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "a10": {
+      "label": "A-10 Warthog",
+      "family": "fastjet",
+      "phases": {
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "FLAPS — SET",
+          "GUN — SAFE",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ],
+        "after": [
+          "GEAR — UP",
+          "FLAPS — UP",
+          "GUN — ARMED",
+          "MASTER ARM — AS BRIEFED",
+          "COUNTERMEASURES — ARMED"
+        ]
+      }
+    },
+    "hawk": { "label": "Hawk T1", "family": "fastjet" },
+    "f4": {
+      "label": "F-4 Phantom II",
+      "family": "fastjet",
+      "phases": {
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "FLAPS — SET",
+          "REHEAT — AS REQUIRED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "mig15": {
+      "label": "MiG-15",
+      "family": "fastjet",
+      "phases": {
+        "start": [
+          "CANOPY — CLOSED & LOCKED",
+          "BATTERY — ON",
+          "AIR START — CHECKED",
+          "OXYGEN — ON",
+          "FUEL — CHECKED",
+          "CHOCKS — IN"
+        ]
+      }
+    },
+    "eel": {
+      "label": "English Electric Lightning",
+      "family": "fastjet",
+      "phases": {
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "NO FLAPS — CONFIRMED",
+          "REHEAT — AS REQUIRED",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "sr71": {
+      "label": "SR-71 Blackbird",
+      "family": "fastjet",
+      "phases": {
+        "start": [
+          "PRESSURE SUIT — SEALED",
+          "CANOPY — CLOSED & LOCKED",
+          "JP-7 / TEB — CHECKED",
+          "INS — ALIGNED",
+          "OXYGEN — ON",
+          "INLET SPIKES — AUTO"
+        ],
+        "after": [
+          "GEAR — UP",
+          "FLAPS — UP",
+          "AFTERBURNER — AS REQUIRED",
+          "INLET SPIKES — AUTO",
+          "FUEL — CHECKED"
+        ]
+      }
+    },
+    "b1": {
+      "label": "B-1 Lancer",
+      "family": "bomber",
+      "phases": {
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "WINGS — 15°",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "b2": {
+      "label": "B-2 Spirit",
+      "family": "bomber",
+      "phases": {
+        "start": [
+          "CREW — ON BOARD",
+          "EJECTION SEATS — ARMED",
+          "BATTERY — ON",
+          "WEAPONS BAY — CLOSED",
+          "INS — ALIGNED",
+          "FUEL — CHECKED"
+        ]
+      }
+    },
+    "vulcan": {
+      "label": "Avro Vulcan",
+      "family": "bomber",
+      "phases": {
+        "takeoff": [
+          "FLIGHT CONTROLS — CHECKED",
+          "TRIM — SET",
+          "NO FLAPS — CONFIRMED",
+          "AIRBRAKE — IN",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ],
+        "approach": [
+          "ALTIMETER — SET",
+          "APPROACH — BRIEFED",
+          "GEAR — DOWN",
+          "AIRBRAKE — AS REQUIRED"
+        ],
+        "landing": [
+          "GEAR — DOWN & LOCKED",
+          "AIRBRAKE — AS REQUIRED",
+          "DRAG CHUTE — ARMED",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "b29": {
+      "label": "Boeing B-29 Superfortress",
+      "family": "historic",
+      "phases": {
+        "start": [
+          "CHOCKS — IN",
+          "FOUR ENGINES — STABLE",
+          "FUEL — CHECKED",
+          "MAGS — OFF",
+          "CREW — STRAPPED IN"
+        ]
+      }
+    },
+    "a6m": {
+      "label": "A6M Zero",
+      "family": "historic",
+      "phases": {
+        "landing": [
+          "GEAR — DOWN",
+          "NO FLAPS — CONFIRMED",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "hurricane": { "label": "Hawker Hurricane", "family": "historic" },
+    "p51": {
+      "label": "P-51 Mustang",
+      "family": "historic",
+      "phases": {
+        "landing": [
+          "GEAR — DOWN",
+          "FLAPS — FULL",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "f4u": {
+      "label": "F4U Corsair",
+      "family": "historic",
+      "phases": {
+        "landing": [
+          "GEAR — DOWN",
+          "FLAPS — FULL",
+          "HOOK — DOWN",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "p38": {
+      "label": "P-38 Lightning",
+      "family": "historic",
+      "phases": {
+        "landing": [
+          "GEAR — DOWN",
+          "FLAPS — FULL",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "stearman": {
+      "label": "Boeing Stearman 75",
+      "family": "historic",
+      "aliases": ["Stearman", "Boeing Stearman", "Stearman 75", "PT-17"],
+      "phases": {
+        "takeoff": [
+          "NO FLAPS — CONFIRMED",
+          "TRIM — SET",
+          "MAGS — BOTH",
+          "MIXTURE — RICH",
+          "TAKEOFF CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "beluga": {
+      "label": "Airbus BelugaXL",
+      "family": "cargo-heavy",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "CARGO — SECURED",
+          "CARGO DOOR — CLOSED & LOCKED",
+          "LOAD SHEET — SIGNED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "dreamlifter": {
+      "label": "Boeing Dreamlifter",
+      "family": "cargo-heavy",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "CARGO — SECURED",
+          "SWING TAIL — CLOSED & LOCKED",
+          "LOAD SHEET — SIGNED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "an225": {
+      "label": "Antonov An-225",
+      "family": "cargo-heavy",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "SIX ENGINES — STABLE",
+          "CARGO — SECURED",
+          "CARGO DOOR — LOCKED",
+          "LOAD SHEET — SIGNED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "an22": {
+      "label": "Antonov An-22",
+      "family": "cargo-heavy",
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "FOUR TURBOPROPS — STABLE",
+          "CARGO — SECURED",
+          "CARGO DOOR — LOCKED",
+          "LOAD SHEET — SIGNED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "dc10": {
+      "label": "McDonnell Douglas DC-10",
+      "family": "classic",
+      "aliases": ["DC-10", "DC10", "DC-10-30"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "FLIGHT ENGINEER — PRESENT",
+          "FUEL PANEL — SET",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "dc10f": {
+      "label": "McDonnell Douglas DC-10 freighter",
+      "family": "classic",
+      "aliases": ["DC-10F", "DC10F", "McDonnell Douglas DC-10F", "DC-10 Freighter"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "CARGO — SECURED",
+          "MAIN DECK DOOR — LOCKED",
+          "FUEL PANEL — SET",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "md11": { "label": "McDonnell Douglas MD-11", "family": "classic" },
+    "md11f": {
+      "label": "McDonnell Douglas MD-11 freighter",
+      "family": "classic",
+      "aliases": ["MD-11F", "MD11F", "McDonnell Douglas MD-11F", "MD-11 Freighter"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "APU — START",
+          "CARGO — SECURED",
+          "MAIN DECK DOOR — LOCKED",
+          "FUEL PANEL — SET",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "md90": {
+      "label": "McDonnell Douglas MD-90",
+      "family": "classic"
+    },
+    "l1011": {
+      "label": "Lockheed L-1011 TriStar",
+      "family": "classic",
+      "aliases": ["L-1011", "L1011", "TriStar", "Lockheed TriStar"],
+      "phases": {
+        "landing": [
+          "GEAR — DOWN",
+          "FLAPS — 35",
+          "DLC — ARMED",
+          "LANDING CLEARANCE — RECEIVED"
+        ]
+      }
+    },
+    "comet": {
+      "label": "De Havilland Comet",
+      "family": "classic",
+      "aliases": ["Comet", "DH Comet", "De Havilland Comet"],
+      "phases": {
+        "start": [
+          "PARKING BRAKE — SET",
+          "BATTERY — ON",
+          "FLIGHT ENGINEER — PRESENT",
+          "FUEL PANEL — SET",
+          "DOORS — CLOSED",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "concorde": {
+      "label": "Concorde",
+      "family": "concorde"
+    },
+    "blimp": {
+      "label": "Blimp",
+      "family": "airship",
+      "aliases": ["Blimp", "Airship", "Non-rigid airship", "Zeppelin", "Goodyear Blimp"],
+      "phases": {
+        "start": [
+          "MOORING — SECURED",
+          "BALLONET PRESSURE — CHECKED",
+          "HELIUM VALVE — CLOSED",
+          "GROUND CREW — BRIEFED",
+          "BATTERY — ON",
+          "BEACON — ON"
+        ]
+      }
+    },
+    "bell412": {
+      "label": "Bell 412",
+      "family": "heli",
+      "aliases": ["Bell 412", "Bell412", "412EP", "Bell 412EPI"],
+      "phases": {
+        "start": [
+          "ROTOR AREA — CLEAR",
+          "HARNESS — FASTENED",
+          "FUEL — CHECKED",
+          "BATTERY — ON",
+          "ROTOR BRAKE — OFF",
+          "HYDRAULICS — CHECKED",
+          "BEACON — ON"
+        ],
+        "shutdown": [
+          "PARKING BRAKE — SET",
+          "ENGINES — OFF",
+          "ROTOR BRAKE — BELOW 40% NR",
+          "BATTERY — OFF",
+          "BLADE TIE-DOWNS — FITTED"
+        ]
+      }
+    },
+    "h135": {
+      "label": "Airbus H135",
+      "family": "heli",
+      "aliases": ["H135", "Airbus H135", "EC135", "EC-135", "H135M"],
+      "phases": {
+        "start": [
+          "ROTOR AREA — CLEAR",
+          "HARNESS — FASTENED",
+          "FADEC — CHECKED",
+          "ECL — FLIGHT",
+          "FUEL — CHECKED",
+          "BATTERY — ON",
+          "BEACON — ON"
+        ],
+        "takeoff": [
+          "CONTROLS — FREE",
+          "NR — 100%",
+          "TORQUE — CHECKED",
+          "HIGE / HOGE — CONFIRMED",
+          "AFCS — ON",
+          "LANDING AREA — CLEAR"
+        ]
+      }
+    },
+    "s92": {
+      "label": "Sikorsky S-92",
+      "family": "heli",
+      "aliases": ["S-92", "S92", "Sikorsky S-92", "S-92A"],
+      "note": "The S-92 retracts its gear; the skid helicopters in the fleet do not.",
+      "phases": {
+        "after": [
+          "GEAR — UP",
+          "CLIMB POWER — SET",
+          "TORQUE — WITHIN LIMITS",
+          "NR — 100%",
+          "AFCS — AS REQUIRED"
+        ],
+        "approach": [
+          "LANDING AREA — CLEAR",
+          "WIND — CHECKED",
+          "GEAR — DOWN & LOCKED",
+          "TORQUE MARGIN — CONFIRMED",
+          "GO-AROUND — BRIEFED"
+        ]
+      }
+    },
+    "uh60": {
+      "label": "UH-60 Black Hawk",
+      "family": "heli-mil",
+      "aliases": ["UH-60", "UH60", "Black Hawk", "UH-60M", "Sikorsky UH-60"],
+      "phases": {
+        "start": [
+          "ROTOR AREA — CLEAR",
+          "HARNESS — FASTENED",
+          "BATTERY — ON",
+          "ENG POWER CONT LEVERS — FLY",
+          "ECL — FLY",
+          "FUEL — CHECKED",
+          "ARMAMENT — SAFE"
+        ],
+        "after": [
+          "CLIMB POWER — SET",
+          "NR — 100%",
+          "AFCS — AS REQUIRED",
+          "ERFS — AS REQUIRED",
+          "ARMAMENT — AS BRIEFED"
+        ]
+      }
+    },
+    "chinook": {
+      "label": "CH-47 Chinook",
+      "family": "heli-mil",
+      "aliases": ["CH-47", "CH47", "Chinook", "CH-47F"],
+      "note": "Tandem rotor: no flaps, no gear lever, and the ramp is part of the configuration.",
+      "phases": {
+        "start": [
+          "ROTOR AREA — CLEAR",
+          "HARNESS — FASTENED",
+          "BATTERY — ON",
+          "AFCS — ON",
+          "DUAL TACH — CHECKED",
+          "RAMPS — CLOSED",
+          "CARGO HOOK — CHECKED"
+        ],
+        "takeoff": [
+          "CONTROLS — FREE",
+          "NR — 100%",
+          "TORQUE — CHECKED",
+          "AFCS — ON",
+          "LANDING ZONE — CLEAR"
+        ],
+        "shutdown": [
+          "ARMAMENT — SAFE",
+          "ENGINES — OFF",
+          "ROTOR BRAKE — AS REQUIRED",
+          "BATTERY — OFF",
+          "RAMPS — OPEN"
+        ]
+      }
+    }
+  },
+  "excluded": [
+    {
+      "label": "Santa's Sled",
+      "aliases": ["Santa's Sled", "Santa Sled", "Santas Sled", "Santa"]
+    },
+    {
+      "label": "Supermarine Walrus",
+      "aliases": ["Walrus", "Supermarine Walrus"]
+    },
+    {
+      "label": "Hot Air Balloon",
+      "aliases": ["Hot Air Balloon", "Balloon", "Hotairballoon"]
+    },
+    {
+      "label": "Paratrike",
+      "aliases": ["Paratrike", "Paramotor", "Powered paraglider"]
+    },
+    {
+      "label": "Wright Flyer",
+      "aliases": ["Wright Flyer", "Wright Brothers Plane", "Wright", "WRIGHT"]
+    },
+    {
+      "label": "Fokker Dr.I",
+      "aliases": ["Fokker Dr.I", "Fokker Dr1", "Dr1", "Fokker"]
+    }
+  ]
+}
